@@ -1,5 +1,5 @@
 # Builds Devly for Windows from the MIT-licensed Code - OSS sources, with the BOX² branding.
-# Run it from the "Actions" tab (workflow_dispatch) or by pushing a tag like v1.0.0.
+# Run it from the "Actions" tab (workflow_dispatch). It takes a few hours.
 name: Build Devly (Windows)
 
 on:
@@ -9,8 +9,6 @@ on:
         description: "Tag de microsoft/vscode à compiler (ex : 1.96.4)"
         required: true
         default: "1.151.1"
-  push:
-    tags: ["v*"]
 
 jobs:
   windows:
