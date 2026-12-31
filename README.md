@@ -8,7 +8,7 @@ Devly is a free code editor for Windows, for any language. It opens on a home pa
 
 It is **built on Code - OSS**, the open source code (MIT licence, by Microsoft) that Visual Studio Code is made from. We did not write that editor: we chose it because it is the best base there is, then made it ours. Devly is not affiliated with Microsoft and uses neither its name, its logo nor its extension store.
 
-**[Download Devly](https://github.com/Babouche06610/Devly/releases/latest)** · [Support BOX² Studio](https://buymeacoffee.com/box2studio)
+**[Download Devly](https://box2-panel.runemodpro.workers.dev/dl/devly)** · [Support BOX² Studio](https://buymeacoffee.com/box2studio)
 
 ## Why use it
 
