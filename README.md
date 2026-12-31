@@ -22,7 +22,7 @@ It is **built on Code - OSS**, the open source code (MIT licence, by Microsoft) 
 
 ## How to use it
 
-1. Unzip the folder, open `Devly.exe`. The home page does the rest: click the numbered cards.
+1. Run `Devly-Setup.exe`. It installs everything for your account, without administrator rights, and puts Devly on the desktop and in the Start menu. The home page does the rest: click the numbered cards.
 2. `Ctrl+F9` runs the open file. In a lesson, it checks your answer.
 3. `Ctrl+Shift+P` finds any command: type "theme", "tester", "project"…
 4. Extensions are in the bar on the left.
@@ -31,7 +31,7 @@ It is **built on Code - OSS**, the open source code (MIT licence, by Microsoft) 
 
 - Extensions come from [Open VSX](https://open-vsx.org), the open store of the Eclipse Foundation. Most of the well-known ones are there. Those reserved for Microsoft products (Live Share, Remote, Pylance, C# Dev Kit…) are not, because their licence forbids it.
 - The program is not signed yet, so Windows may say "Unknown publisher" the first time.
-- Devly tells you about new versions. You download them yourself: it does not replace its own files.
+- Devly tells you about new versions. Run the new installer over the old one: your settings and projects stay.
 
 ## How it is written
 
@@ -47,6 +47,7 @@ This repository holds only what makes Devly different. A script applies it to a 
 | `scripts/packs.py` | builds the menu language packs from [vscode-loc](https://github.com/microsoft/vscode-loc) (MIT) |
 | `extensions/box2-studio/` | home page, tutorial (12 chapters), lessons, tester, projects, theme gallery |
 | `extensions/box2-themes/`, `theme-box2/` | the themes |
+| `installer/devly.nsi` | the installer, made with [NSIS](https://nsis.sourceforge.io) |
 | `.github/workflows/build.yml` | builds Devly for Windows |
 
 The home page, lessons and tester are plain JavaScript, with no framework. The languages that need no install run on [Pyodide](https://pyodide.org) (Python), [Wasmoon](https://github.com/ceifa/wasmoon) (Lua) and [sql.js](https://sql.js.org) (SQLite). Their licences are in `extensions/box2-studio/licenses`.

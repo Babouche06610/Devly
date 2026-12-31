@@ -36,5 +36,5 @@
   "tunnelApplicationName": "devly-tunnel",
   "win32TunnelServiceMutex": "box2devly-tunnelservice",
   "win32TunnelMutex": "box2devly-tunnel",
-  "devlyVersion": "1.3.1"
+  "devlyVersion": "1.3.2"
 }
