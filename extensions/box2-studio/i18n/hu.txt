@@ -1,0 +1,106 @@
+Kezdőlap
+Üdvözlünk
+Bemutató
+Mutasd meg
+Üdvözlünk a Devlyben.
+Három kérdés, aztán körbevezetlek.
+A nyelved
+még {0}
+Te és a kód
+Még sosem programoztam
+Tudok egy keveset
+Már programozok
+A stílusod
+Bemutató indítása
+Mutasd, mi más
+Inkább magam nézek körül
+Mit készítünk ma?
+Mappa megnyitása
+Projekt kezdése
+{0} sablon
+Tanulás folytatása
+Tanulj meg programozni
+a nulláról
+Új fájl írása
+Bemutató folytatása
+Bemutató végigjárása
+minden elmagyarázva
+Folytasd, ahol abbahagytad
+Telihold. Minden leckét befejeztél.
+{0}/{1} lecke. A hold egyre fényesebb, ahogy tanulsz.
+A bemutató
+Jobb oldalon marad, miközben az igazi Devlyt használod, rámutat a dolgokra, és látja, ha megcsináltad őket. Kezdd, ahol akarod.
+Rövid leckék valódi kóddal. Te írsz, a Devly ellenőriz, és megmondja, mi a hiba. Minden működik internet nélkül.
+Folytatás
+Kezdés
+Vezetett projektek
+Egy igazi dolog, lépésről lépésre. A kódod lépésről lépésre veled megy, és a végén a tiéd marad.
+{0} lépés
+Indulj olyanból, ami működik
+Minden sablon azonnal működik, és van hozzá egy lista, mit próbálj ki utána.
+{0} téma
+Tíz belőlük, minden nap mások. Egy kattintás, és kész.
+Az összes megnézése
+Lepj meg
+A Code - OSS-re építve
+Fájl vagy parancs keresése
+Fájl megnyitása
+Tároló klónozása
+{0} lecke
+Még semmi. A mappáid itt várnak majd rád.
+A nap feladata
+A nap témája
+Billentyűk, amiket érdemes tudni
+Ugrás egy fájlra
+Bármely parancs futtatása
+A fájl futtatása
+Sor kikommentelése
+Következő találat kijelölése
+Sor mozgatása
+Ugrás a definícióra
+Átnevezés mindenhol
+Keresés minden fájlban
+Terminál megnyitása
+Szerkesztő kettéosztása
+Az összes gyorsbillentyű
+Ez az oldal jelenjen meg a Devly indításakor
+Kész!
+Te jössz
+Befejezés
+Kihagyás
+Tovább
+Vissza
+Kilépés a bemutatóból
+Válaszom ellenőrzése
+Ellenőrzés…
+Adj egy tippet
+kezdd újra ezt
+Még mindig nem megy? Mutass egy megoldást
+Ez az.
+Majdnem. Ez történt:
+Soha nem áll le
+A program hibával megállt
+Valószínűleg egy ciklus örökké fut. Nézd meg, minek kellene leállítania.
+várt
+kapott
+Következő lépés
+Következő lecke
+Vissza a kezdőlapra
+Megtartás egy mappában
+Nyiss meg egy programot, és teszteld itt egy bemenettel és a várt válasszal.
+Fut…
+Tesztek futtatása
+Teszt hozzáadása
+Amit a program kap
+Amit ki kell írnia
+Amit kiírt
+Témák
+Téma keresése
+Mind
+Kedvencek
+Sor
+eredménye
+Az eredmény helyes
+(semmi)
+Még nincs teszt. A teszt egy bemenet és a várt válasz.
+Itt nincs semmi. Próbálj másik színt.

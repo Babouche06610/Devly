@@ -1,0 +1,106 @@
+Baile
+Fáilte
+Treoir
+Taispeáin dom
+Fáilte go Devly.
+Trí cheist, agus ansin taispeánfaidh mé gach rud duit.
+Do theanga
+{0} eile
+Tusa agus cód
+Níor chódaigh mé riamh
+Tá beagán ar eolas agam
+Códaím cheana féin
+Do stíl
+Tosaigh an treoir
+Taispeáin dom cad atá difriúil
+Breathnóidh mé thart liom féin
+Cad a dhéanfaimid inniu?
+Oscail fillteán
+Tosaigh tionscadal
+{0} teimpléad
+Lean ort ag foghlaim
+Foghlaim códú
+ón tús
+Scríobh comhad nua
+Lean leis an treoir
+Déan an treoir
+gach rud mínithe
+Lean ar aghaidh ón áit ar stad tú
+Lán gealaí. Chríochnaigh tú gach ceacht.
+{0} as {1} ceacht. Lasann an ghealach de réir mar a fhoghlaimíonn tú.
+An treoir
+Fanann sí ar dheis agus tú ag úsáid Devly i ndáiríre, taispeánann sí rudaí agus feiceann sí nuair a bhíonn siad déanta agat. Tosaigh áit ar bith.
+Ceachtanna gearra le cód fíor. Scríobhann tusa, seiceálann Devly agus deir sé cad atá mícheart. Oibríonn gach rud as líne.
+Lean ar aghaidh
+Tosaigh
+Tionscadail threoraithe
+Rud fíor amháin, tógtha céim ar chéim. Leanann do chód ó chéim go céim, agus coinníonn tú é ag an deireadh.
+{0} céim
+Tosaigh ó rud a oibríonn
+Ritheann gach teimpléad mar atá sé, le liosta rudaí le triail ina dhiaidh.
+{0} téama
+Deich gcinn acu, difriúil gach lá. Cliceáil amháin agus tá sé i bhfeidhm.
+Féach orthu go léir
+Cuir iontas orm
+Tógtha ar Code - OSS
+Aimsigh comhad nó ordú
+Oscail comhad
+Clónáil stór
+{0} ceacht
+Faic fós. Beidh d'fhillteáin ag fanacht leat anseo.
+Cleachtadh an lae
+Téama an lae
+Eochracha ar fiú a bheith ar eolas
+Téigh go comhad
+Rith ordú ar bith
+Rith an comhad seo
+Cuir líne i nóta tráchta
+Roghnaigh an chéad mheaitseáil eile
+Bog líne
+Téigh go dtí an sainmhíniú
+Athainmnigh gach áit
+Cuardaigh i ngach comhad
+Oscail an teirminéal
+Roinn an t-eagarthóir
+Na haicearraí go léir
+Taispeáin an leathanach seo nuair a thosaíonn Devly
+Déanta!
+Do shealsa
+Críochnaigh
+Léim thar
+Ar aghaidh
+Siar
+Fág an treoir
+Seiceáil mo fhreagra
+Ag seiceáil…
+Tabhair leid dom
+tosaigh an ceann seo arís
+Fós i bhfostú? Taispeáin réiteach
+Sin é.
+Beagnach. Seo a tharla:
+Ní stopann sé riamh
+Stop an clár ar earráid
+Is dócha go bhfuil lúb ag rith go deo. Féach cad ba cheart í a stopadh.
+ag súil le
+fuarthas
+An chéad chéim eile
+An chéad cheacht eile
+Ar ais abhaile
+Coinnigh i bhfillteán é
+Oscail clár agus tástáil anseo é le hionchur agus an freagra a bhfuil tú ag súil leis.
+Ag rith…
+Rith na tástálacha
+Cuir tástáil leis
+An méid a fhaigheann an clár
+An méid ba cheart dó a phriontáil
+An méid a phriontáil sé
+Téamaí
+Aimsigh téama
+Gach ceann
+Ceanáin
+Líne
+tugann
+Tá an toradh ceart
+(faic)
+Gan tástáil fós. Is éard is tástáil ann ionchur agus an freagra a bhfuil tú ag súil leis.
+Faic anseo. Bain triail as dath eile.

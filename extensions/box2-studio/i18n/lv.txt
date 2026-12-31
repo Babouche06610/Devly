@@ -1,0 +1,106 @@
+Sākums
+Laipni lūdzam
+Pamācība
+Parādi man
+Laipni lūdzam Devly.
+Trīs jautājumi, un tad es visu parādīšu.
+Tava valoda
+vēl {0}
+Tu un kods
+Es nekad neesmu programmējis
+Es mazliet zinu
+Es jau programmēju
+Tavs izskats
+Sākt pamācību
+Parādi, kas ir citādi
+Es apskatīšos pats
+Ko šodien veidosim?
+Atvērt mapi
+Sākt projektu
+Veidnes: {0}
+Turpināt mācīties
+Iemācīties programmēt
+no nulles
+Rakstīt jaunu failu
+Turpināt pamācību
+Iziet pamācību
+viss izskaidrots
+Turpini tur, kur beidzi
+Pilnmēness. Tu esi pabeidzis visas nodarbības.
+Nodarbības: {0} no {1}. Mēness iedegas, kamēr tu mācies.
+Pamācība
+Tā paliek labajā pusē, kamēr lieto īsto Devly, rāda lietas un redz, kad tu tās izdari. Sāc, kur vēlies.
+Īsas nodarbības ar īstu kodu. Tu raksti, Devly pārbauda un pasaka, kas nav kārtībā. Viss darbojas bez interneta.
+Turpināt
+Sākt
+Projekti ar norādēm
+Viena īsta lieta, veidota soli pa solim. Tavs kods turpinās no soļa uz soli, un beigās tas paliek tev.
+Soļi: {0}
+Sāc ar kaut ko, kas strādā
+Katra veidne darbojas uzreiz, un tai ir saraksts ar lietām, ko izmēģināt.
+Motīvi: {0}
+Desmit no tiem, katru dienu citi. Viens klikšķis, un gatavs.
+Skatīt visus
+Pārsteidz mani
+Veidots uz Code - OSS bāzes
+Atrast failu vai komandu
+Atvērt failu
+Klonēt repozitoriju
+Nodarbības: {0}
+Vēl nekā nav. Tavas mapes gaidīs tevi šeit.
+Dienas uzdevums
+Dienas motīvs
+Taustiņi, ko vērts zināt
+Doties uz failu
+Izpildīt jebkuru komandu
+Palaist šo failu
+Komentēt rindu
+Atlasīt nākamo atbilstību
+Pārvietot rindu
+Doties uz definīciju
+Pārdēvēt visur
+Meklēt visos failos
+Atvērt termināli
+Sadalīt redaktoru
+Visi īsinājumtaustiņi
+Rādīt šo lapu, kad Devly startē
+Gatavs!
+Tava kārta
+Pabeigt
+Izlaist
+Tālāk
+Atpakaļ
+Iziet no pamācības
+Pārbaudīt manu atbildi
+Pārbauda…
+Dod mājienu
+sākt šo no jauna
+Joprojām neizdodas? Parādi risinājumu
+Tieši tā.
+Gandrīz. Lūk, kas notika:
+Tas nekad nebeidzas
+Programma apstājās kļūdas dēļ
+Cikls, visticamāk, darbojas bezgalīgi. Paskaties, kam tas būtu jāaptur.
+gaidīts
+iegūts
+Nākamais solis
+Nākamā nodarbība
+Uz sākumu
+Paturēt mapē
+Atver programmu un pārbaudi to šeit ar ievadi un gaidīto atbildi.
+Darbojas…
+Palaist testus
+Pievienot testu
+Ko programma saņem
+Kas tai jāizdrukā
+Ko tā izdrukāja
+Motīvi
+Atrast motīvu
+Visi
+Izlase
+Rinda
+dod
+Rezultāts ir pareizs
+(nekas)
+Testu vēl nav. Tests ir ievade un gaidītā atbilde.
+Šeit nekā nav. Pamēģini citu krāsu.

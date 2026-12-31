@@ -1,0 +1,106 @@
+Início
+Boas-vindas
+Tutorial
+Mostre-me
+Boas-vindas ao Devly.
+Três perguntas e depois mostro tudo.
+Seu idioma
+mais {0}
+Você e o código
+Nunca programei
+Sei um pouco
+Já programo
+Seu visual
+Começar o tutorial
+Mostre o que muda
+Vou explorar por conta própria
+O que vamos fazer hoje?
+Abrir uma pasta
+Começar um projeto
+{0} modelos
+Continuar aprendendo
+Aprender a programar
+do zero
+Escrever um arquivo novo
+Continuar o tutorial
+Fazer o tutorial
+tudo, explicado
+Continue de onde parou
+Lua cheia. Você terminou todas as lições.
+{0} de {1} lições. A lua se ilumina conforme você aprende.
+O tutorial
+Ele fica à direita enquanto você usa o Devly de verdade, aponta as coisas e vê quando você as fez. Comece por onde quiser.
+Lições curtas com código de verdade. Você escreve, o Devly verifica e diz o que está errado. Tudo funciona offline.
+Continuar
+Começar
+Projetos guiados
+Algo real, construído passo a passo. Seu código segue de um passo para o outro e, no fim, é seu.
+{0} passos
+Partir de algo que funciona
+Cada modelo funciona como está, com uma lista de coisas para tentar depois.
+{0} temas
+Dez deles, diferentes a cada dia. Um clique e pronto.
+Ver todos
+Surpreenda-me
+Feito sobre Code - OSS
+Encontrar um arquivo ou comando
+Abrir um arquivo
+Clonar um repositório
+{0} lições
+Nada ainda. Suas pastas vão esperar por você aqui.
+Exercício do dia
+Tema do dia
+Teclas que vale a pena conhecer
+Ir para um arquivo
+Executar qualquer comando
+Executar este arquivo
+Comentar uma linha
+Selecionar a próxima ocorrência
+Mover uma linha
+Ir para a definição
+Renomear em todo lugar
+Buscar em todos os arquivos
+Abrir o terminal
+Dividir o editor
+Todos os atalhos
+Mostrar esta página ao abrir o Devly
+Feito!
+Sua vez
+Concluir
+Pular
+Próximo
+Voltar
+Sair do tutorial
+Verificar minha resposta
+Verificando…
+Me dê uma dica
+recomeçar esta
+Ainda não deu? Mostre uma solução
+Isso mesmo.
+Quase. Veja o que aconteceu:
+Nunca para
+O programa parou por causa de um erro
+Provavelmente um laço nunca termina. Veja o que deveria pará-lo.
+esperado
+obtido
+Próximo passo
+Próxima lição
+Voltar ao início
+Guardar em uma pasta
+Abra um programa e teste-o aqui com uma entrada e a resposta que você espera.
+Executando…
+Executar os testes
+Adicionar um teste
+O que o programa recebe
+O que ele deve mostrar
+O que ele mostrou
+Temas
+Buscar um tema
+Todos
+Favoritos
+Linha
+dá
+O resultado está certo
+(nada)
+Nenhum teste ainda. Um teste é uma entrada e a resposta que você espera.
+Nada aqui. Tente outra cor.

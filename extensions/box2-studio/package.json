@@ -1,0 +1,419 @@
+{
+  "name": "box2-studio",
+  "displayName": "BOX² Studio",
+  "description": "Home, DevDumies lessons, tester, projects and theme gallery for Devly",
+  "version": "1.3.1",
+  "publisher": "box2studio",
+  "license": "MIT",
+  "engines": {
+    "vscode": "*"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./extension.js",
+  "icon": "media/icon.png",
+  "activationEvents": [
+    "onStartupFinished",
+    "onWebviewPanel:box2.home",
+    "onWebviewPanel:box2.themes",
+    "onWebviewPanel:box2.welcome"
+  ],
+  "extensionKind": [
+    "ui"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": true
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "box2.home",
+        "title": "Home",
+        "category": "Devly",
+        "icon": "$(home)"
+      },
+      {
+        "command": "box2.welcome",
+        "title": "Welcome",
+        "category": "Devly",
+        "icon": "$(star-empty)"
+      },
+      {
+        "command": "box2.language",
+        "title": "Language",
+        "category": "Devly",
+        "icon": "$(globe)"
+      },
+      {
+        "command": "box2.guide",
+        "title": "Tutorial",
+        "category": "Devly",
+        "icon": "$(question)"
+      },
+      {
+        "command": "box2.themes",
+        "title": "Theme Gallery",
+        "category": "Devly",
+        "icon": "$(symbol-color)"
+      },
+      {
+        "command": "box2.randomTheme",
+        "title": "Surprise Theme",
+        "category": "Devly",
+        "icon": "$(sparkle)"
+      },
+      {
+        "command": "box2.newProject",
+        "title": "New Project",
+        "category": "Devly",
+        "icon": "$(new-folder)"
+      },
+      {
+        "command": "box2.run",
+        "title": "Run This File",
+        "category": "Devly",
+        "icon": "$(play)"
+      },
+      {
+        "command": "box2.tester",
+        "title": "Open the Tester",
+        "category": "Devly",
+        "icon": "$(beaker)"
+      },
+      {
+        "command": "box2.lesson",
+        "title": "Open a Lesson",
+        "category": "DevDumies",
+        "icon": "$(mortar-board)"
+      },
+      {
+        "command": "box2.check",
+        "title": "Check My Answer",
+        "category": "DevDumies",
+        "icon": "$(check)"
+      },
+      {
+        "command": "box2.resetProgress",
+        "title": "Start All Lessons Over",
+        "category": "DevDumies"
+      },
+      {
+        "command": "box2.checkUpdate",
+        "title": "Check for Updates",
+        "category": "Devly"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "box2.run",
+        "key": "ctrl+f9",
+        "mac": "cmd+f9",
+        "when": "box2.canRun && !box2.lessonFile"
+      },
+      {
+        "command": "box2.check",
+        "key": "ctrl+f9",
+        "mac": "cmd+f9",
+        "when": "box2.lessonFile"
+      }
+    ],
+    "menus": {
+      "editor/title/run": [
+        {
+          "command": "box2.run",
+          "when": "box2.canRun && !box2.lessonFile",
+          "group": "navigation@0"
+        }
+      ],
+      "editor/title": [
+        {
+          "command": "box2.check",
+          "when": "box2.lessonFile",
+          "group": "navigation@0"
+        }
+      ],
+      "view/title": [
+        {
+          "command": "box2.home",
+          "when": "view == box2.learn",
+          "group": "navigation"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "box2.lesson",
+          "when": "true"
+        }
+      ]
+    },
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "devdumies",
+          "title": "DevDumies",
+          "icon": "media/learn.svg"
+        }
+      ],
+      "panel": [
+        {
+          "id": "box2tester",
+          "title": "Tester",
+          "icon": "$(beaker)"
+        }
+      ],
+      "secondarySidebar": [
+        {
+          "id": "devlyguide",
+          "title": "Tutorial",
+          "icon": "$(question)"
+        }
+      ]
+    },
+    "views": {
+      "devdumies": [
+        {
+          "id": "box2.learn",
+          "name": "Learn to code"
+        }
+      ],
+      "box2tester": [
+        {
+          "id": "box2.testerView",
+          "name": "Tester",
+          "type": "webview",
+          "icon": "$(beaker)"
+        }
+      ],
+      "devlyguide": [
+        {
+          "id": "box2.guideView",
+          "name": "Tutorial",
+          "type": "webview",
+          "icon": "$(question)"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Devly",
+      "properties": {
+        "devly.home.showOnStartup": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the Home page when Devly opens without a file."
+        },
+        "devly.language": {
+          "type": "string",
+          "enum": [
+            "en",
+            "fr",
+            "de",
+            "es",
+            "it",
+            "pt",
+            "nl",
+            "pl",
+            "ca",
+            "da",
+            "sv",
+            "nb",
+            "fi",
+            "is",
+            "et",
+            "lv",
+            "lt",
+            "cs",
+            "sk",
+            "sl",
+            "hr",
+            "bs",
+            "sr",
+            "mk",
+            "bg",
+            "sq",
+            "ro",
+            "hu",
+            "el",
+            "mt",
+            "ga",
+            "uk",
+            "be",
+            "ru",
+            "tr",
+            "zh-cn",
+            "zh-tw",
+            "ja",
+            "ko",
+            "hi",
+            "bn",
+            "ur",
+            "ar",
+            "fa",
+            "he",
+            "id",
+            "ms",
+            "vi",
+            "th",
+            "fil",
+            "sw",
+            "ta"
+          ],
+          "enumItemLabels": [
+            "English",
+            "Français",
+            "Deutsch",
+            "Español",
+            "Italiano",
+            "Português",
+            "Nederlands",
+            "Polski",
+            "Català",
+            "Dansk",
+            "Svenska",
+            "Norsk",
+            "Suomi",
+            "Íslenska",
+            "Eesti",
+            "Latviešu",
+            "Lietuvių",
+            "Čeština",
+            "Slovenčina",
+            "Slovenščina",
+            "Hrvatski",
+            "Bosanski",
+            "Српски",
+            "Македонски",
+            "Български",
+            "Shqip",
+            "Română",
+            "Magyar",
+            "Ελληνικά",
+            "Malti",
+            "Gaeilge",
+            "Українська",
+            "Беларуская",
+            "Русский",
+            "Türkçe",
+            "简体中文",
+            "繁體中文",
+            "日本語",
+            "한국어",
+            "हिन्दी",
+            "বাংলা",
+            "اردو",
+            "العربية",
+            "فارسی",
+            "עברית",
+            "Bahasa Indonesia",
+            "Bahasa Melayu",
+            "Tiếng Việt",
+            "ไทย",
+            "Filipino",
+            "Kiswahili",
+            "தமிழ்"
+          ],
+          "markdownEnumDescriptions": [
+            "English",
+            "French",
+            "German",
+            "Spanish",
+            "Italian",
+            "Portuguese",
+            "Dutch",
+            "Polish",
+            "Catalan",
+            "Danish",
+            "Swedish",
+            "Norwegian",
+            "Finnish",
+            "Icelandic",
+            "Estonian",
+            "Latvian",
+            "Lithuanian",
+            "Czech",
+            "Slovak",
+            "Slovenian",
+            "Croatian",
+            "Bosnian",
+            "Serbian",
+            "Macedonian",
+            "Bulgarian",
+            "Albanian",
+            "Romanian",
+            "Hungarian",
+            "Greek",
+            "Maltese",
+            "Irish",
+            "Ukrainian",
+            "Belarusian",
+            "Russian",
+            "Turkish",
+            "Chinese (Simplified)",
+            "Chinese (Traditional)",
+            "Japanese",
+            "Korean",
+            "Hindi",
+            "Bengali",
+            "Urdu",
+            "Arabic",
+            "Persian",
+            "Hebrew",
+            "Indonesian",
+            "Malay",
+            "Vietnamese",
+            "Thai",
+            "Filipino",
+            "Swahili",
+            "Tamil"
+          ],
+          "default": "en",
+          "markdownDescription": "Language of Devly's own pages: Welcome, Home, tutorial, tester. The code, the lessons and the menus stay in English. For the menus, run [Devly: Language](command:box2.language)."
+        },
+        "devly.updates.check": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask BOX² Studio once a day whether a new version exists. Only the version number is sent."
+        }
+      }
+    },
+    "configurationDefaults": {
+      "workbench.startupEditor": "none",
+      "editor.smoothScrolling": true,
+      "editor.cursorSmoothCaretAnimation": "on",
+      "editor.cursorBlinking": "smooth",
+      "workbench.list.smoothScrolling": true,
+      "terminal.integrated.smoothScrolling": true,
+      "editor.bracketPairColorization.enabled": true,
+      "editor.guides.bracketPairs": "active",
+      "editor.stickyScroll.enabled": true,
+      "editor.linkedEditing": true,
+      "editor.fontFamily": "'IBM Plex Mono', Consolas, 'Courier New', monospace",
+      "editor.fontSize": 14,
+      "editor.lineHeight": 1.6,
+      "editor.padding.top": 10,
+      "editor.cursorWidth": 2,
+      "editor.renderLineHighlight": "all",
+      "editor.minimap.renderCharacters": false,
+      "terminal.integrated.fontFamily": "'IBM Plex Mono', Consolas, monospace",
+      "terminal.integrated.lineHeight": 1.15
+    },
+    "taskDefinitions": [
+      {
+        "type": "devly",
+        "required": [
+          "n"
+        ],
+        "properties": {
+          "n": {
+            "type": "number",
+            "description": "Run number"
+          }
+        }
+      }
+    ]
+  },
+  "devly": "1.3.1"
+}

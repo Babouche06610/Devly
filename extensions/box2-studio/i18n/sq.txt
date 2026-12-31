@@ -1,0 +1,106 @@
+Kreu
+Mirë se vjen
+Udhëzues
+Më trego
+Mirë se vjen në Devly.
+Tri pyetje, pastaj të tregoj gjithçka.
+Gjuha jote
+edhe {0}
+Ti dhe kodi
+Nuk kam programuar kurrë
+Di pak
+Programoj tashmë
+Pamja jote
+Fillo udhëzuesin
+Më trego çfarë ndryshon
+Do ta shoh vetë
+Çfarë bëjmë sot?
+Hap një dosje
+Fillo një projekt
+{0} modele
+Vazhdo të mësosh
+Mëso të programosh
+nga zeroja
+Shkruaj një skedar të ri
+Vazhdo udhëzuesin
+Ndiq udhëzuesin
+gjithçka e shpjeguar
+Vazhdo aty ku e le
+Hënë e plotë. I mbarove të gjitha mësimet.
+{0} nga {1} mësime. Hëna ndriçohet ndërsa mëson.
+Udhëzuesi
+Qëndron djathtas ndërsa përdor Devly-n e vërtetë, tregon gjërat dhe sheh kur i ke bërë. Fillo ku të duash.
+Mësime të shkurtra me kod të vërtetë. Ti shkruan, Devly kontrollon dhe të thotë çfarë nuk shkon. Gjithçka punon pa internet.
+Vazhdo
+Fillo
+Projekte të udhëhequra
+Një gjë e vërtetë, e ndërtuar hap pas hapi. Kodi yt vazhdon nga një hap te tjetri dhe në fund e mban.
+{0} hapa
+Nisu nga diçka që punon
+Çdo model punon siç është, me një listë gjërash për të provuar më pas.
+{0} tema
+Dhjetë prej tyre, çdo ditë të ndryshme. Një klik dhe u vendos.
+Shihi të gjitha
+Më befaso
+Ndërtuar mbi Code - OSS
+Gjej një skedar ose një komandë
+Hap një skedar
+Klono një depo
+{0} mësime
+Ende asgjë. Dosjet e tua do të të presin këtu.
+Ushtrimi i ditës
+Tema e ditës
+Taste që ia vlen t'i dish
+Shko te një skedar
+Ekzekuto çdo komandë
+Ekzekuto këtë skedar
+Komento një rresht
+Zgjidh përputhjen tjetër
+Zhvendos një rresht
+Shko te përkufizimi
+Riemërto kudo
+Kërko në të gjithë skedarët
+Hap terminalin
+Ndaj redaktorin
+Të gjitha shkurtoret
+Shfaq këtë faqe kur niset Devly
+U bë!
+Radha jote
+Përfundo
+Kapërce
+Tjetra
+Mbrapa
+Dil nga udhëzuesi
+Kontrollo përgjigjen time
+Po kontrollohet…
+Më jep një ndihmë
+fillo këtë nga e para
+Ende i ngecur? Trego një zgjidhje
+Pikërisht.
+Gati. Ja çfarë ndodhi:
+Nuk ndalet kurrë
+Programi u ndal nga një gabim
+Ndoshta një cikël vazhdon pa fund. Shiko çfarë duhet ta ndalë.
+pritej
+u mor
+Hapi tjetër
+Mësimi tjetër
+Kthehu në kreu
+Mbaje në një dosje
+Hap një program dhe provoje këtu me një hyrje dhe përgjigjen që pret.
+Po ekzekutohet…
+Ekzekuto testet
+Shto një test
+Çfarë merr programi
+Çfarë duhet të shfaqë
+Çfarë shfaqi
+Temat
+Gjej një temë
+Të gjitha
+Të preferuarat
+Rreshti
+jep
+Rezultati është i saktë
+(asgjë)
+Ende asnjë test. Një test është një hyrje dhe përgjigjja që pret.
+Asgjë këtu. Provo një ngjyrë tjetër.

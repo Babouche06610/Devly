@@ -1,0 +1,106 @@
+Home
+Maligayang pagdating
+Tutorial
+Ipakita mo
+Maligayang pagdating sa Devly.
+Tatlong tanong, tapos ililibot kita.
+Wika mo
+{0} pa
+Ikaw at ang code
+Hindi pa ako nakapag-code
+May kaunti akong alam
+Nagko-code na ako
+Itsura mo
+Simulan ang tutorial
+Ipakita kung ano ang naiiba
+Ako na lang ang titingin
+Ano ang gagawin natin ngayon?
+Magbukas ng folder
+Magsimula ng proyekto
+{0} template
+Ituloy ang pag-aaral
+Matutong mag-code
+mula sa simula
+Sumulat ng bagong file
+Ituloy ang tutorial
+Gawin ang tutorial
+lahat, ipinaliwanag
+Ituloy kung saan ka huminto
+Kabilugan ng buwan. Natapos mo ang lahat ng aralin.
+{0} sa {1} aralin. Lumiliwanag ang buwan habang natututo ka.
+Ang tutorial
+Nasa kanan ito habang ginagamit mo ang totoong Devly, itinuturo ang mga bagay, at nakikita kapag nagawa mo na. Magsimula kahit saan.
+Maiikling aralin na may totoong code. Ikaw ang susulat, si Devly ang titingin at magsasabi kung ano ang mali. Gumagana lahat kahit offline.
+Ituloy
+Simulan
+Mga proyektong may gabay
+Isang totoong bagay, binuo nang paisa-isang hakbang. Tuloy ang code mo sa bawat hakbang, at sa dulo ay sa iyo na.
+{0} hakbang
+Magsimula sa gumagana na
+Gumagana agad ang bawat template, may listahan ng puwedeng subukan pagkatapos.
+{0} tema
+Sampu sa mga ito, iba araw-araw. Isang click lang.
+Tingnan lahat
+Sorpresahin mo ako
+Gawa sa Code - OSS
+Maghanap ng file o command
+Magbukas ng file
+Mag-clone ng repository
+{0} aralin
+Wala pa. Dito maghihintay ang mga folder mo.
+Pagsasanay ngayong araw
+Tema ngayong araw
+Mga key na dapat malaman
+Pumunta sa file
+Patakbuhin ang anumang command
+Patakbuhin ang file na ito
+Gawing komento ang linya
+Piliin ang susunod na tugma
+Ilipat ang linya
+Pumunta sa depinisyon
+Palitan ang pangalan kahit saan
+Maghanap sa lahat ng file
+Buksan ang terminal
+Hatiin ang editor
+Lahat ng shortcut
+Ipakita ang pahinang ito kapag bumukas ang Devly
+Tapos na!
+Ikaw naman
+Tapusin
+Laktawan
+Susunod
+Bumalik
+Umalis sa tutorial
+Suriin ang sagot ko
+Sinusuri…
+Bigyan mo ako ng clue
+ulitin ito
+Hirap pa rin? Ipakita ang isang solusyon
+Iyan na nga.
+Muntik na. Ito ang nangyari:
+Hindi ito tumitigil
+Huminto ang program dahil sa error
+Baka walang katapusan ang isang loop. Tingnan kung ano ang dapat magpahinto rito.
+inaasahan
+nakuha
+Susunod na hakbang
+Susunod na aralin
+Bumalik sa home
+Itago sa isang folder
+Magbukas ng program at subukan dito gamit ang input at ang inaasahan mong sagot.
+Tumatakbo…
+Patakbuhin ang mga test
+Magdagdag ng test
+Ang natatanggap ng program
+Ang dapat nitong i-print
+Ang na-print nito
+Mga tema
+Maghanap ng tema
+Lahat
+Mga paborito
+Linya
+nagbibigay ng
+Tama ang resulta
+(wala)
+Wala pang test. Ang test ay isang input at ang inaasahan mong sagot.
+Wala rito. Subukan ang ibang kulay.

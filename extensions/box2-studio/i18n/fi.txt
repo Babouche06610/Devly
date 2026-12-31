@@ -1,0 +1,106 @@
+Koti
+Tervetuloa
+Opastus
+Näytä
+Tervetuloa Devlyyn.
+Kolme kysymystä, sitten näytän paikat.
+Kielesi
+{0} muuta
+Sinä ja koodi
+En ole koskaan koodannut
+Osaan vähän
+Osaan jo koodata
+Tyylisi
+Aloita opastus
+Näytä, mikä on erilaista
+Tutustun itsekseni
+Mitä teemme tänään?
+Avaa kansio
+Aloita projekti
+{0} mallia
+Jatka oppimista
+Opi koodaamaan
+alusta asti
+Kirjoita uusi tiedosto
+Jatka opastusta
+Käy opastus läpi
+kaikki selitettynä
+Jatka siitä, mihin jäit
+Täysikuu. Olet suorittanut kaikki oppitunnit.
+{0}/{1} oppituntia. Kuu kirkastuu, kun opit.
+Opastus
+Se pysyy oikealla, kun käytät oikeaa Devlyä, osoittaa asioita ja näkee, milloin olet tehnyt ne. Aloita mistä haluat.
+Lyhyitä oppitunteja oikealla koodilla. Sinä kirjoitat, Devly tarkistaa ja kertoo, mikä on pielessä. Kaikki toimii ilman verkkoa.
+Jatka
+Aloita
+Ohjatut projektit
+Yksi oikea juttu, rakennettuna vaihe vaiheelta. Koodisi jatkuu vaiheesta toiseen, ja lopuksi saat pitää sen.
+{0} vaihetta
+Aloita jostain, joka toimii
+Jokainen malli toimii sellaisenaan, ja mukana on lista kokeiltavista asioista.
+{0} teemaa
+Kymmenen niistä, joka päivä eri. Yksi napsautus ja se on käytössä.
+Näytä kaikki
+Yllätä minut
+Perustuu Code - OSS:ään
+Etsi tiedosto tai komento
+Avaa tiedosto
+Kloonaa repository
+{0} oppituntia
+Ei vielä mitään. Kansiosi odottavat sinua täällä.
+Päivän harjoitus
+Päivän teema
+Näppäimet, jotka kannattaa tietää
+Siirry tiedostoon
+Suorita mikä tahansa komento
+Suorita tämä tiedosto
+Kommentoi rivi
+Valitse seuraava osuma
+Siirrä riviä
+Siirry määritelmään
+Nimeä uudelleen kaikkialla
+Etsi kaikista tiedostoista
+Avaa pääte
+Jaa editori
+Kaikki pikanäppäimet
+Näytä tämä sivu, kun Devly käynnistyy
+Valmis!
+Sinun vuorosi
+Lopeta
+Ohita
+Seuraava
+Takaisin
+Poistu opastuksesta
+Tarkista vastaukseni
+Tarkistetaan…
+Anna vihje
+aloita tämä alusta
+Vieläkin jumissa? Näytä ratkaisu
+Juuri noin.
+Melkein. Näin kävi:
+Se ei lopu koskaan
+Ohjelma pysähtyi virheeseen
+Silmukka pyörii luultavasti loputtomiin. Katso, minkä pitäisi lopettaa se.
+odotettu
+saatu
+Seuraava vaihe
+Seuraava oppitunti
+Takaisin alkuun
+Säilytä se kansiossa
+Avaa ohjelma ja testaa sitä täällä syötteellä ja odottamallasi vastauksella.
+Käynnissä…
+Suorita testit
+Lisää testi
+Mitä ohjelma saa
+Mitä sen pitää tulostaa
+Mitä se tulosti
+Teemat
+Etsi teema
+Kaikki
+Suosikit
+Rivi
+antaa
+Tulos on oikein
+(ei mitään)
+Ei vielä testejä. Testi on syöte ja vastaus, jota odotat.
+Täällä ei ole mitään. Kokeile toista väriä.

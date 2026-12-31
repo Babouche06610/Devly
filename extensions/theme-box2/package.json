@@ -1,0 +1,15 @@
+{
+  "name": "theme-box2",
+  "displayName": "BOX² Studio Theme",
+  "description": "Thème sombre BOX² Studio pour Devly",
+  "version": "1.0.0",
+  "publisher": "box2studio",
+  "license": "MIT",
+  "engines": { "vscode": "*" },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [
+      { "id": "BOX² Dark", "label": "BOX² Dark", "uiTheme": "vs-dark", "path": "./themes/box2-dark.json" }
+    ]
+  }
+}

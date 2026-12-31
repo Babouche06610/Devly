@@ -1,0 +1,106 @@
+Početna
+Dobro došli
+Vodič
+Pokaži mi
+Dobro došli u Devly.
+Tri pitanja, a onda ću ti sve pokazati.
+Tvoj jezik
+još {0}
+Ti i kod
+Nikad nisam programirao
+Znam ponešto
+Već programiram
+Tvoj izgled
+Pokreni vodič
+Pokaži što je drukčije
+Razgledat ću sam
+Što danas radimo?
+Otvori mapu
+Započni projekt
+Predlošci: {0}
+Nastavi učiti
+Nauči programirati
+od nule
+Napiši novu datoteku
+Nastavi vodič
+Prođi vodič
+sve objašnjeno
+Nastavi gdje si stao
+Pun mjesec. Završio si sve lekcije.
+Lekcije: {0} od {1}. Mjesec svijetli sve jače dok učiš.
+Vodič
+Ostaje desno dok koristiš pravi Devly, pokazuje stvari i vidi kad ih napraviš. Počni gdje želiš.
+Kratke lekcije s pravim kodom. Ti pišeš, Devly provjerava i kaže što nije u redu. Sve radi bez interneta.
+Nastavi
+Kreni
+Vođeni projekti
+Jedna prava stvar, građena korak po korak. Tvoj kod ide iz koraka u korak i na kraju ostaje tebi.
+Koraci: {0}
+Kreni od nečega što radi
+Svaki predložak radi odmah i ima popis stvari koje možeš isprobati.
+Teme: {0}
+Deset njih, svaki dan druge. Jedan klik i gotovo.
+Pogledaj sve
+Iznenadi me
+Izgrađeno na Code - OSS
+Pronađi datoteku ili naredbu
+Otvori datoteku
+Kloniraj repozitorij
+Lekcije: {0}
+Još ništa. Tvoje mape čekat će te ovdje.
+Vježba dana
+Tema dana
+Tipke koje vrijedi znati
+Idi na datoteku
+Pokreni bilo koju naredbu
+Pokreni ovu datoteku
+Zakomentiraj redak
+Odaberi sljedeće podudaranje
+Premjesti redak
+Idi na definiciju
+Preimenuj svugdje
+Traži u svim datotekama
+Otvori terminal
+Podijeli uređivač
+Svi prečaci
+Prikaži ovu stranicu pri pokretanju Devlyja
+Gotovo!
+Ti si na redu
+Završi
+Preskoči
+Dalje
+Natrag
+Napusti vodič
+Provjeri moj odgovor
+Provjeravam…
+Daj mi savjet
+počni ovu ispočetka
+Još ne ide? Pokaži rješenje
+To je to.
+Skoro. Evo što se dogodilo:
+Nikad ne staje
+Program je stao zbog pogreške
+Petlja se vjerojatno vrti u beskraj. Pogledaj što bi je trebalo zaustaviti.
+očekivano
+dobiveno
+Sljedeći korak
+Sljedeća lekcija
+Natrag na početnu
+Zadrži u mapi
+Otvori program i isprobaj ga ovdje s ulazom i odgovorom koji očekuješ.
+Radi…
+Pokreni testove
+Dodaj test
+Što program prima
+Što mora ispisati
+Što je ispisao
+Teme
+Pronađi temu
+Sve
+Omiljene
+Redak
+daje
+Rezultat je točan
+(ništa)
+Još nema testova. Test je ulaz i odgovor koji očekuješ.
+Ovdje nema ničega. Probaj drugu boju.

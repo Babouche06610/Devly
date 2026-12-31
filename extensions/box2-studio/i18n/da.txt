@@ -1,0 +1,106 @@
+Hjem
+Velkommen
+Vejledning
+Vis mig
+Velkommen til Devly.
+Tre spørgsmål, så viser jeg dig rundt.
+Dit sprog
+{0} mere
+Dig og kode
+Jeg har aldrig kodet
+Jeg kan lidt
+Jeg koder allerede
+Dit look
+Start vejledningen
+Vis mig, hvad der er anderledes
+Jeg kigger mig selv omkring
+Hvad laver vi i dag?
+Åbn en mappe
+Start et projekt
+{0} skabeloner
+Fortsæt med at lære
+Lær at kode
+fra nul
+Skriv en ny fil
+Fortsæt vejledningen
+Tag vejledningen
+alt forklaret
+Fortsæt, hvor du slap
+Fuldmåne. Du har klaret alle lektioner.
+{0} af {1} lektioner. Månen lyser op, mens du lærer.
+Vejledningen
+Den bliver til højre, mens du bruger det rigtige Devly, peger på ting og ser, når du har gjort dem. Start, hvor du vil.
+Korte lektioner med rigtig kode. Du skriver, Devly tjekker og siger, hvad der er galt. Alt virker offline.
+Fortsæt
+Start
+Guidede projekter
+Noget rigtigt, bygget trin for trin. Din kode følger med fra trin til trin, og til sidst beholder du den.
+{0} trin
+Start med noget, der virker
+Hver skabelon kører, som den er, med en liste over ting at prøve bagefter.
+{0} temaer
+Ti af dem, nye hver dag. Et klik, og det er på.
+Se dem alle
+Overrask mig
+Bygget på Code - OSS
+Find en fil eller en kommando
+Åbn en fil
+Klon et repository
+{0} lektioner
+Intet endnu. Dine mapper venter på dig her.
+Dagens øvelse
+Dagens tema
+Taster, der er værd at kende
+Gå til en fil
+Kør en kommando
+Kør denne fil
+Kommentér en linje
+Markér næste forekomst
+Flyt en linje
+Gå til definitionen
+Omdøb overalt
+Søg i alle filer
+Åbn terminalen
+Del editoren
+Alle genveje
+Vis denne side, når Devly starter
+Færdig!
+Din tur
+Afslut
+Spring over
+Næste
+Tilbage
+Forlad vejledningen
+Tjek mit svar
+Tjekker…
+Giv mig et hint
+start denne forfra
+Stadig fast? Vis en løsning
+Sådan.
+Næsten. Det her skete der:
+Det stopper aldrig
+Programmet stoppede på en fejl
+En løkke kører nok for evigt. Se på, hvad der skal stoppe den.
+forventet
+fik
+Næste trin
+Næste lektion
+Tilbage til start
+Gem det i en mappe
+Åbn et program, og test det her med et input og det svar, du forventer.
+Kører…
+Kør testene
+Tilføj en test
+Hvad programmet får
+Hvad det skal skrive
+Hvad det skrev
+Temaer
+Find et tema
+Alle
+Favoritter
+Linje
+giver
+Resultatet er rigtigt
+(intet)
+Ingen test endnu. En test er et input og det svar, du forventer.
+Intet her. Prøv en anden farve.

@@ -1,0 +1,106 @@
+Start
+Witaj
+Samouczek
+Pokaż mi
+Witaj w Devly.
+Trzy pytania, a potem cię oprowadzę.
+Twój język
+jeszcze {0}
+Ty i kod
+Nigdy nie programowałem
+Znam podstawy
+Już programuję
+Twój wygląd
+Zacznij samouczek
+Pokaż, co jest inne
+Rozejrzę się na własną rękę
+Co dziś tworzymy?
+Otwórz folder
+Zacznij projekt
+Szablony: {0}
+Ucz się dalej
+Naucz się programować
+od zera
+Napisz nowy plik
+Kontynuuj samouczek
+Przejdź samouczek
+wszystko wyjaśnione
+Wróć do tego, co było
+Pełnia. Masz za sobą wszystkie lekcje.
+Lekcje: {0} z {1}. Księżyc rozświetla się, gdy się uczysz.
+Samouczek
+Zostaje po prawej, gdy używasz prawdziwego Devly, wskazuje rzeczy i widzi, kiedy je zrobisz. Zacznij, gdzie chcesz.
+Krótkie lekcje z prawdziwym kodem. Ty piszesz, Devly sprawdza i mówi, co jest nie tak. Wszystko działa offline.
+Kontynuuj
+Zacznij
+Projekty krok po kroku
+Coś prawdziwego, budowane krok po kroku. Twój kod przechodzi do następnych kroków, a na końcu zostaje z tobą.
+Kroki: {0}
+Zacznij od czegoś, co działa
+Każdy szablon działa od razu i ma listę rzeczy do wypróbowania.
+Motywy: {0}
+Dziesięć z nich, codziennie inne. Jedno kliknięcie i gotowe.
+Zobacz wszystkie
+Zaskocz mnie
+Zbudowano na Code - OSS
+Znajdź plik lub polecenie
+Otwórz plik
+Sklonuj repozytorium
+Lekcje: {0}
+Jeszcze nic. Twoje foldery będą tu czekać.
+Ćwiczenie dnia
+Motyw dnia
+Klawisze, które warto znać
+Przejdź do pliku
+Uruchom dowolne polecenie
+Uruchom ten plik
+Zakomentuj wiersz
+Zaznacz następne wystąpienie
+Przenieś wiersz
+Przejdź do definicji
+Zmień nazwę wszędzie
+Szukaj we wszystkich plikach
+Otwórz terminal
+Podziel edytor
+Wszystkie skróty
+Pokazuj tę stronę po uruchomieniu Devly
+Gotowe!
+Twoja kolej
+Zakończ
+Pomiń
+Dalej
+Wstecz
+Opuść samouczek
+Sprawdź moją odpowiedź
+Sprawdzanie…
+Daj mi podpowiedź
+zacznij tę od nowa
+Nadal nic? Pokaż rozwiązanie
+Właśnie tak.
+Prawie. Oto, co się stało:
+To się nigdy nie kończy
+Program zatrzymał się na błędzie
+Pewnie pętla działa bez końca. Zobacz, co powinno ją zatrzymać.
+oczekiwano
+otrzymano
+Następny krok
+Następna lekcja
+Wróć na start
+Zachowaj w folderze
+Otwórz program i przetestuj go tutaj: podaj dane i oczekiwaną odpowiedź.
+Trwa…
+Uruchom testy
+Dodaj test
+Co dostaje program
+Co ma wypisać
+Co wypisał
+Motywy
+Znajdź motyw
+Wszystkie
+Ulubione
+Wiersz
+daje
+Wynik jest poprawny
+(nic)
+Nie ma jeszcze testów. Test to dane wejściowe i oczekiwana odpowiedź.
+Nic tu nie ma. Spróbuj innego koloru.

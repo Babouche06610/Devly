@@ -1,0 +1,106 @@
+Laman utama
+Selamat datang
+Tutorial
+Tunjukkan
+Selamat datang ke Devly.
+Tiga soalan, kemudian saya tunjukkan semuanya.
+Bahasa anda
+{0} lagi
+Anda dan kod
+Saya tidak pernah mengekod
+Saya tahu sedikit
+Saya sudah mengekod
+Gaya anda
+Mulakan tutorial
+Tunjukkan apa yang berbeza
+Saya tengok sendiri
+Apa kita buat hari ini?
+Buka folder
+Mulakan projek
+{0} templat
+Terus belajar
+Belajar mengekod
+dari kosong
+Tulis fail baharu
+Teruskan tutorial
+Ikuti tutorial
+semuanya diterangkan
+Sambung dari tempat anda berhenti
+Bulan penuh. Anda telah menamatkan semua pelajaran.
+{0} daripada {1} pelajaran. Bulan semakin cerah semasa anda belajar.
+Tutorial
+Ia kekal di sebelah kanan semasa anda menggunakan Devly sebenar, menunjukkan perkara dan tahu bila anda sudah melakukannya. Mulakan di mana-mana.
+Pelajaran ringkas dengan kod sebenar. Anda menulis, Devly menyemak dan memberitahu apa yang salah. Semuanya berfungsi luar talian.
+Teruskan
+Mula
+Projek berpandu
+Satu benda sebenar, dibina langkah demi langkah. Kod anda bersambung dari satu langkah ke langkah lain, dan akhirnya milik anda.
+{0} langkah
+Mulakan dengan sesuatu yang berfungsi
+Setiap templat terus berfungsi, dengan senarai perkara untuk dicuba kemudian.
+{0} tema
+Sepuluh daripadanya, berbeza setiap hari. Satu klik dan ia dipasang.
+Lihat semua
+Kejutkan saya
+Dibina atas Code - OSS
+Cari fail atau arahan
+Buka fail
+Klon repositori
+{0} pelajaran
+Belum ada apa-apa. Folder anda akan menunggu di sini.
+Latihan hari ini
+Tema hari ini
+Kekunci yang patut diketahui
+Pergi ke fail
+Jalankan sebarang arahan
+Jalankan fail ini
+Jadikan baris komen
+Pilih padanan seterusnya
+Alihkan baris
+Pergi ke definisi
+Namakan semula di semua tempat
+Cari dalam semua fail
+Buka terminal
+Bahagikan editor
+Semua pintasan
+Tunjukkan halaman ini apabila Devly bermula
+Siap!
+Giliran anda
+Tamat
+Langkau
+Seterusnya
+Kembali
+Keluar dari tutorial
+Semak jawapan saya
+Menyemak…
+Beri saya petunjuk
+ulang yang ini
+Masih buntu? Tunjukkan satu penyelesaian
+Itulah dia.
+Hampir. Ini yang berlaku:
+Ia tidak pernah berhenti
+Program berhenti kerana ralat
+Mungkin ada gelung yang berjalan selamanya. Lihat apa yang patut menghentikannya.
+dijangka
+diperoleh
+Langkah seterusnya
+Pelajaran seterusnya
+Kembali ke laman utama
+Simpan dalam folder
+Buka program dan uji di sini dengan input dan jawapan yang anda jangka.
+Berjalan…
+Jalankan ujian
+Tambah ujian
+Apa yang program terima
+Apa yang patut dicetak
+Apa yang dicetak
+Tema
+Cari tema
+Semua
+Kegemaran
+Baris
+memberi
+Hasilnya betul
+(tiada)
+Belum ada ujian. Ujian ialah input dan jawapan yang anda jangka.
+Tiada apa-apa. Cuba warna lain.

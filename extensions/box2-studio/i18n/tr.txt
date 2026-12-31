@@ -1,0 +1,106 @@
+Ana sayfa
+Hoş geldin
+Eğitim
+Göster
+Devly'ye hoş geldin.
+Üç soru, sonra sana her yeri gösteririm.
+Dilin
+{0} dil daha
+Sen ve kod
+Hiç kod yazmadım
+Biraz biliyorum
+Zaten kod yazıyorum
+Görünümün
+Eğitime başla
+Neyin farklı olduğunu göster
+Kendim bakarım
+Bugün ne yapıyoruz?
+Klasör aç
+Proje başlat
+{0} şablon
+Öğrenmeye devam et
+Kod yazmayı öğren
+sıfırdan
+Yeni dosya yaz
+Eğitime devam et
+Eğitimi al
+her şey anlatılıyor
+Kaldığın yerden devam et
+Dolunay. Tüm dersleri bitirdin.
+{0} / {1} ders. Sen öğrendikçe ay aydınlanır.
+Eğitim
+Sen gerçek Devly'yi kullanırken sağda durur, yerleri gösterir ve yaptığını görür. İstediğin yerden başla.
+Gerçek kodla kısa dersler. Sen yazarsın, Devly denetler ve neyin yanlış olduğunu söyler. Hepsi internetsiz çalışır.
+Devam et
+Başla
+Adım adım projeler
+Adım adım kurulan gerçek bir şey. Kodun bir adımdan diğerine geçer ve sonunda sende kalır.
+{0} adım
+Çalışan bir şeyden başla
+Her şablon olduğu gibi çalışır ve sonra deneyebileceğin şeylerin listesi vardır.
+{0} tema
+Bunlardan on tanesi, her gün farklı. Bir tık yeter.
+Hepsini gör
+Şaşırt beni
+Code - OSS üzerine kuruldu
+Dosya veya komut bul
+Dosya aç
+Depo klonla
+{0} ders
+Henüz bir şey yok. Klasörlerin seni burada bekleyecek.
+Günün alıştırması
+Günün teması
+Bilmeye değer tuşlar
+Dosyaya git
+Herhangi bir komutu çalıştır
+Bu dosyayı çalıştır
+Satırı yorum yap
+Sonraki eşleşmeyi seç
+Satırı taşı
+Tanıma git
+Her yerde yeniden adlandır
+Tüm dosyalarda ara
+Terminali aç
+Düzenleyiciyi böl
+Tüm kısayollar
+Devly açılınca bu sayfayı göster
+Tamam!
+Sıra sende
+Bitir
+Atla
+İleri
+Geri
+Eğitimden çık
+Cevabımı denetle
+Denetleniyor…
+İpucu ver
+buna baştan başla
+Hâlâ olmadı mı? Bir çözüm göster
+İşte bu.
+Neredeyse. Olan şu:
+Hiç durmuyor
+Program bir hatayla durdu
+Bir döngü sonsuza dek dönüyor olabilir. Onu neyin durdurması gerektiğine bak.
+beklenen
+çıkan
+Sonraki adım
+Sonraki ders
+Ana sayfaya dön
+Bir klasörde sakla
+Bir program aç ve burada bir girdi ve beklediğin cevapla dene.
+Çalışıyor…
+Testleri çalıştır
+Test ekle
+Programın aldığı
+Yazdırması gereken
+Yazdırdığı
+Temalar
+Tema bul
+Tümü
+Favoriler
+Satır
+verir
+Sonuç doğru
+(hiçbir şey)
+Henüz test yok. Test, bir girdi ve beklediğin cevaptır.
+Burada bir şey yok. Başka bir renk dene.

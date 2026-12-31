@@ -1,0 +1,106 @@
+Avaleht
+Tere tulemast
+Juhend
+Näita mulle
+Tere tulemast Devlysse.
+Kolm küsimust, siis näitan sulle kõike.
+Sinu keel
+veel {0}
+Sina ja kood
+Ma pole kunagi programmeerinud
+Oskan natuke
+Ma juba programmeerin
+Sinu välimus
+Alusta juhendit
+Näita, mis on teisiti
+Vaatan ise ringi
+Mida me täna teeme?
+Ava kaust
+Alusta projekti
+{0} malli
+Jätka õppimist
+Õpi programmeerima
+nullist
+Kirjuta uus fail
+Jätka juhendit
+Läbi juhend
+kõik selgitatud
+Jätka sealt, kus pooleli jäid
+Täiskuu. Oled kõik õppetunnid läbinud.
+{0}/{1} õppetundi. Kuu läheb õppides heledamaks.
+Juhend
+See püsib paremal, kui kasutad päris Devlyt, näitab asju ja näeb, millal oled need teinud. Alusta kust tahad.
+Lühikesed õppetunnid päris koodiga. Sina kirjutad, Devly kontrollib ja ütleb, mis on valesti. Kõik töötab ilma võrguta.
+Jätka
+Alusta
+Juhendatud projektid
+Midagi päris, ehitatud samm-sammult. Sinu kood liigub sammust sammu kaasa ja lõpuks jääb see sulle.
+{0} sammu
+Alusta millestki, mis töötab
+Iga mall töötab kohe ja sellega on kaasas loend asjadest, mida proovida.
+{0} teemat
+Kümme neist, iga päev erinevad. Üks klõps ja see on peal.
+Vaata kõiki
+Üllata mind
+Ehitatud Code - OSS-i põhjal
+Leia fail või käsk
+Ava fail
+Klooni repositoorium
+{0} õppetundi
+Veel pole midagi. Sinu kaustad ootavad sind siin.
+Päeva harjutus
+Päeva teema
+Klahvid, mida tasub teada
+Mine faili juurde
+Käivita mis tahes käsk
+Käivita see fail
+Kommenteeri rida
+Vali järgmine vaste
+Liiguta rida
+Mine definitsiooni juurde
+Nimeta kõikjal ümber
+Otsi kõigist failidest
+Ava terminal
+Poolita redaktor
+Kõik kiirklahvid
+Näita seda lehte Devly käivitumisel
+Tehtud!
+Sinu kord
+Lõpeta
+Jäta vahele
+Edasi
+Tagasi
+Välju juhendist
+Kontrolli mu vastust
+Kontrollin…
+Anna vihje
+alusta seda uuesti
+Ikka kinni? Näita lahendust
+Just nii.
+Peaaegu. Juhtus see:
+See ei lõpe kunagi
+Programm peatus vea tõttu
+Tsükkel töötab ilmselt lõputult. Vaata, mis peaks selle lõpetama.
+oodatud
+saadud
+Järgmine samm
+Järgmine õppetund
+Tagasi avalehele
+Hoia see kaustas
+Ava programm ja testi seda siin sisendi ja oodatava vastusega.
+Töötab…
+Käivita testid
+Lisa test
+Mida programm saab
+Mida see peab väljastama
+Mida see väljastas
+Teemad
+Leia teema
+Kõik
+Lemmikud
+Rida
+annab
+Tulemus on õige
+(mitte midagi)
+Teste veel pole. Test on sisend ja vastus, mida ootad.
+Siin pole midagi. Proovi teist värvi.

@@ -1,0 +1,78 @@
+# Builds Devly for Windows from the MIT-licensed Code - OSS sources, with the BOX² branding.
+# Run it from the "Actions" tab (workflow_dispatch) or by pushing a tag like v1.0.0.
+name: Build Devly (Windows)
+
+on:
+  workflow_dispatch:
+    inputs:
+      vscode_ref:
+        description: "Tag de microsoft/vscode à compiler (ex : 1.96.4)"
+        required: true
+        default: "1.151.1"
+  push:
+    tags: ["v*"]
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 240
+    env:
+      DEVLY_NO_MAPS: "1"
+      VSCODE_REF: ${{ github.event.inputs.vscode_ref || '1.151.1' }}
+    steps:
+      - name: Devly sources
+        uses: actions/checkout@v4
+
+      - name: Code - OSS sources (MIT)
+        uses: actions/checkout@v4
+        with:
+          repository: microsoft/vscode
+          ref: ${{ env.VSCODE_REF }}
+          path: vscode
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: vscode/.nvmrc
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Branding
+        run: node scripts/brand.mjs vscode
+
+      - name: Install dependencies
+        working-directory: vscode
+        run: |
+          npm install --global pnpm@12.26.0
+          pnpm install --frozen-lockfile
+        env:
+          ELECTRON_SKIP_BINARY_DOWNLOAD: ""
+
+      - name: Build
+        working-directory: vscode
+        run: pnpm run gulp vscode-win32-x64-min
+
+      - name: Portable zip
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force out | Out-Null
+          Compress-Archive -Path VSCode-win32-x64\* -DestinationPath out\Devly-win32-x64-portable.zip
+
+      - name: Installer (per user)
+        working-directory: vscode
+        continue-on-error: true
+        run: |
+          pnpm run gulp vscode-win32-x64-inno-updater
+          pnpm run gulp vscode-win32-x64-user-setup
+
+      - name: Collect installer
+        shell: pwsh
+        continue-on-error: true
+        run: Get-ChildItem -Recurse -Filter "*Setup*.exe" vscode\.build | Copy-Item -Destination out
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Devly-windows
+          path: out/*

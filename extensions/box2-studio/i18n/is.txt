@@ -1,0 +1,106 @@
+Heim
+Velkomin
+Kennsla
+Sýndu mér
+Velkomin í Devly.
+Þrjár spurningar, svo sýni ég þér um.
+Tungumálið þitt
+{0} í viðbót
+Þú og kóði
+Ég hef aldrei forritað
+Ég kann smávegis
+Ég forrita nú þegar
+Útlitið þitt
+Byrja kennsluna
+Sýndu mér hvað er öðruvísi
+Ég skoða mig um á eigin vegum
+Hvað búum við til í dag?
+Opna möppu
+Byrja verkefni
+{0} sniðmát
+Halda áfram að læra
+Læra að forrita
+frá grunni
+Skrifa nýja skrá
+Halda kennslunni áfram
+Fara í kennsluna
+allt útskýrt
+Haltu áfram þar sem frá var horfið
+Fullt tungl. Þú hefur lokið öllum æfingum.
+{0} af {1} æfingum. Tunglið lýsist upp eftir því sem þú lærir.
+Kennslan
+Hún er til hægri á meðan þú notar Devly í alvöru, bendir á hlutina og sér þegar þú hefur gert þá. Byrjaðu hvar sem er.
+Stuttar æfingar með alvöru kóða. Þú skrifar, Devly athugar og segir hvað er að. Allt virkar án nettengingar.
+Halda áfram
+Byrja
+Verkefni með leiðsögn
+Eitthvað alvöru, byggt skref fyrir skref. Kóðinn þinn fylgir með milli skrefa og að lokum átt þú hann.
+{0} skref
+Byrjaðu á einhverju sem virkar
+Hvert sniðmát virkar eins og það er, með lista yfir hluti til að prófa næst.
+{0} þemu
+Tíu þeirra, ný á hverjum degi. Einn smellur og það er komið á.
+Sjá öll
+Komdu mér á óvart
+Byggt á Code - OSS
+Finna skrá eða skipun
+Opna skrá
+Klóna gagnahirslu
+{0} æfingar
+Ekkert enn. Möppurnar þínar bíða eftir þér hér.
+Æfing dagsins
+Þema dagsins
+Lyklar sem vert er að kunna
+Fara í skrá
+Keyra hvaða skipun sem er
+Keyra þessa skrá
+Setja línu í athugasemd
+Velja næstu samsvörun
+Færa línu
+Fara í skilgreininguna
+Endurnefna alls staðar
+Leita í öllum skrám
+Opna skipanalínuna
+Skipta ritlinum
+Allir flýtilyklar
+Sýna þessa síðu þegar Devly ræsist
+Búið!
+Þú átt leik
+Ljúka
+Sleppa
+Næsta
+Til baka
+Hætta í kennslunni
+Athuga svarið mitt
+Athuga…
+Gefðu mér vísbendingu
+byrja upp á nýtt á þessari
+Ennþá föst? Sýna lausn
+Þetta er það.
+Næstum. Þetta gerðist:
+Þetta stoppar aldrei
+Forritið stöðvaðist á villu
+Lykkja keyrir líklega endalaust. Skoðaðu hvað á að stöðva hana.
+væntanlegt
+fékkst
+Næsta skref
+Næsta æfing
+Aftur heim
+Geyma í möppu
+Opnaðu forrit og prófaðu það hér með inntaki og svarinu sem þú býst við.
+Í gangi…
+Keyra prófin
+Bæta við prófi
+Það sem forritið fær
+Það sem það á að prenta
+Það sem það prentaði
+Þemu
+Finna þema
+Allt
+Uppáhald
+Lína
+gefur
+Niðurstaðan er rétt
+(ekkert)
+Ekkert próf enn. Próf er inntak og svarið sem þú býst við.
+Ekkert hér. Prófaðu annan lit.

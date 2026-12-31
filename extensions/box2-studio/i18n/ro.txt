@@ -1,0 +1,106 @@
+Acasă
+Bun venit
+Tutorial
+Arată-mi
+Bun venit în Devly.
+Trei întrebări, apoi îți arăt tot.
+Limba ta
+încă {0}
+Tu și codul
+Nu am programat niciodată
+Știu puțin
+Programez deja
+Stilul tău
+Începe tutorialul
+Arată-mi ce e diferit
+Mă uit singur
+Ce facem azi?
+Deschide un folder
+Începe un proiect
+{0} modele
+Continuă să înveți
+Învață să programezi
+de la zero
+Scrie un fișier nou
+Continuă tutorialul
+Fă tutorialul
+totul, explicat
+Continuă de unde ai rămas
+Lună plină. Ai terminat toate lecțiile.
+{0} din {1} lecții. Luna se luminează pe măsură ce înveți.
+Tutorialul
+Rămâne în dreapta cât folosești Devly pe bune, îți arată lucrurile și vede când le-ai făcut. Începe de unde vrei.
+Lecții scurte cu cod adevărat. Tu scrii, Devly verifică și îți spune ce nu e bine. Totul merge offline.
+Continuă
+Începe
+Proiecte ghidate
+Un lucru adevărat, construit pas cu pas. Codul tău merge mai departe de la un pas la altul, iar la final îl păstrezi.
+{0} pași
+Pornește de la ceva care merge
+Fiecare model merge așa cum este, cu o listă de lucruri de încercat apoi.
+{0} teme
+Zece dintre ele, altele în fiecare zi. Un clic și gata.
+Vezi-le pe toate
+Surprinde-mă
+Construit pe Code - OSS
+Găsește un fișier sau o comandă
+Deschide un fișier
+Clonează un depozit
+{0} lecții
+Nimic încă. Folderele tale te vor aștepta aici.
+Exercițiul zilei
+Tema zilei
+Taste care merită știute
+Mergi la un fișier
+Rulează orice comandă
+Rulează acest fișier
+Comentează o linie
+Selectează următoarea potrivire
+Mută o linie
+Mergi la definiție
+Redenumește peste tot
+Caută în toate fișierele
+Deschide terminalul
+Împarte editorul
+Toate scurtăturile
+Arată această pagină la pornirea Devly
+Gata!
+E rândul tău
+Termină
+Sari peste
+Înainte
+Înapoi
+Ieși din tutorial
+Verifică răspunsul meu
+Se verifică…
+Dă-mi un indiciu
+ia-o pe aceasta de la capăt
+Tot blocat? Arată o soluție
+Exact.
+Aproape. Iată ce s-a întâmplat:
+Nu se oprește niciodată
+Programul s-a oprit la o eroare
+Probabil o buclă merge la nesfârșit. Uită-te ce ar trebui să o oprească.
+așteptat
+obținut
+Pasul următor
+Lecția următoare
+Înapoi acasă
+Păstrează-l într-un folder
+Deschide un program și testează-l aici cu o intrare și răspunsul pe care îl aștepți.
+Rulează…
+Rulează testele
+Adaugă un test
+Ce primește programul
+Ce trebuie să afișeze
+Ce a afișat
+Teme
+Caută o temă
+Toate
+Favorite
+Linia
+dă
+Rezultatul este corect
+(nimic)
+Niciun test încă. Un test este o intrare și răspunsul pe care îl aștepți.
+Nimic aici. Încearcă altă culoare.

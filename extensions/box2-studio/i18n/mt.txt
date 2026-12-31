@@ -1,0 +1,106 @@
+Paġna ewlenija
+Merħba
+Gwida
+Urini
+Merħba f'Devly.
+Tliet mistoqsijiet, imbagħad nurik kollox.
+Il-lingwa tiegħek
+{0} oħra
+Int u l-kodiċi
+Qatt ma pprogrammajt
+Naf ftit
+Diġà nipprogramma
+Id-dehra tiegħek
+Ibda l-gwida
+Urini x'inhu differenti
+Nara waħdi
+X'se nagħmlu llum?
+Iftaħ folder
+Ibda proġett
+{0} mudelli
+Kompli tgħallem
+Tgħallem tipprogramma
+miż-żero
+Ikteb fajl ġdid
+Kompli l-gwida
+Segwi l-gwida
+kollox spjegat
+Kompli minn fejn ħallejt
+Qamar kwinta. Lestejt il-lezzjonijiet kollha.
+{0} minn {1} lezzjonijiet. Il-qamar jixgħel hekk kif titgħallem.
+Il-gwida
+Tibqa' fuq il-lemin waqt li tuża d-Devly veru, turik l-affarijiet u tara meta tagħmilhom. Ibda minn fejn trid.
+Lezzjonijiet qosra b'kodiċi veru. Int tikteb, Devly jiċċekkja u jgħidlek x'inhu ħażin. Kollox jaħdem mingħajr internet.
+Kompli
+Ibda
+Proġetti ggwidati
+Ħaġa vera, mibnija pass pass. Il-kodiċi tiegħek ikompli minn pass għall-ieħor, u fl-aħħar iżżommu.
+{0} passi
+Ibda minn xi ħaġa li taħdem
+Kull mudell jaħdem kif inhu, b'lista ta' affarijiet x'tipprova wara.
+{0} temi
+Għaxra minnhom, differenti kuljum. Klikk waħda u lest.
+Arahom kollha
+Issorprendini
+Mibni fuq Code - OSS
+Sib fajl jew kmand
+Iftaħ fajl
+Ikklona repożitorju
+{0} lezzjonijiet
+Għadu xejn. Il-folders tiegħek jistennewk hawn.
+L-eżerċizzju tal-jum
+It-tema tal-jum
+Tasti li ta' min tkun taf
+Mur f'fajl
+Ħaddem kwalunkwe kmand
+Ħaddem dan il-fajl
+Ikkummenta linja
+Agħżel it-taqbila li jmiss
+Mexxi linja
+Mur fid-definizzjoni
+Semmi mill-ġdid kullimkien
+Fittex fil-fajls kollha
+Iftaħ it-terminal
+Aqsam l-editur
+Ix-shortcuts kollha
+Uri din il-paġna meta jinfetaħ Devly
+Lest!
+Imissek int
+Spiċċa
+Aqbeż
+Li jmiss
+Lura
+Oħroġ mill-gwida
+Iċċekkja r-risposta tiegħi
+Qed jiċċekkja…
+Agħtini ħjiel
+erġa' ibda din
+Għadek imwaħħal? Uri soluzzjoni
+Hekk hu.
+Kważi. Dan ġara:
+Ma jieqaf qatt
+Il-programm waqaf bi żball
+Probabbilment loop qed idur għal dejjem. Ara x'għandu jwaqqfu.
+mistenni
+miksub
+Il-pass li jmiss
+Il-lezzjoni li jmiss
+Lura fil-paġna ewlenija
+Żommu f'folder
+Iftaħ programm u ttestjah hawn b'input u r-risposta li tistenna.
+Qed jaħdem…
+Ħaddem it-testijiet
+Żid test
+X'jirċievi l-programm
+X'għandu juri
+X'wera
+Temi
+Sib tema
+Kollha
+Favoriti
+Linja
+jagħti
+Ir-riżultat hu tajjeb
+(xejn)
+Għad m'hemmx testijiet. Test hu input u r-risposta li tistenna.
+M'hawn xejn. Ipprova kulur ieħor.

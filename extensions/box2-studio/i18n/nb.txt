@@ -1,0 +1,106 @@
+Hjem
+Velkommen
+Veiledning
+Vis meg
+Velkommen til Devly.
+Tre spørsmål, så viser jeg deg rundt.
+Språket ditt
+{0} til
+Du og kode
+Jeg har aldri kodet
+Jeg kan litt
+Jeg koder allerede
+Stilen din
+Start veiledningen
+Vis meg hva som er annerledes
+Jeg ser meg rundt selv
+Hva lager vi i dag?
+Åpne en mappe
+Start et prosjekt
+{0} maler
+Fortsett å lære
+Lær å kode
+fra null
+Skriv en ny fil
+Fortsett veiledningen
+Ta veiledningen
+alt forklart
+Fortsett der du slapp
+Fullmåne. Du har fullført alle leksjonene.
+{0} av {1} leksjoner. Månen lyser opp mens du lærer.
+Veiledningen
+Den blir til høyre mens du bruker ekte Devly, peker på ting og ser når du har gjort dem. Start hvor du vil.
+Korte leksjoner med ekte kode. Du skriver, Devly sjekker og sier hva som er galt. Alt fungerer uten nett.
+Fortsett
+Start
+Veiledede prosjekter
+Noe ekte, bygget steg for steg. Koden din følger med fra steg til steg, og til slutt beholder du den.
+{0} steg
+Start med noe som virker
+Hver mal kjører som den er, med en liste over ting å prøve etterpå.
+{0} temaer
+Ti av dem, nye hver dag. Ett klikk, og det er på.
+Se alle
+Overrask meg
+Bygget på Code - OSS
+Finn en fil eller en kommando
+Åpne en fil
+Klon et repository
+{0} leksjoner
+Ingenting ennå. Mappene dine venter på deg her.
+Dagens øvelse
+Dagens tema
+Taster det er verdt å kunne
+Gå til en fil
+Kjør en kommando
+Kjør denne filen
+Kommenter en linje
+Marker neste treff
+Flytt en linje
+Gå til definisjonen
+Gi nytt navn overalt
+Søk i alle filer
+Åpne terminalen
+Del editoren
+Alle snarveiene
+Vis denne siden når Devly starter
+Ferdig!
+Din tur
+Fullfør
+Hopp over
+Neste
+Tilbake
+Forlat veiledningen
+Sjekk svaret mitt
+Sjekker…
+Gi meg et hint
+start denne på nytt
+Står du fortsatt fast? Vis en løsning
+Sånn, ja.
+Nesten. Dette skjedde:
+Det stopper aldri
+Programmet stoppet på en feil
+En løkke går nok i evighet. Se på hva som skal stoppe den.
+forventet
+fikk
+Neste steg
+Neste leksjon
+Tilbake til start
+Behold det i en mappe
+Åpne et program, og test det her med inndata og svaret du forventer.
+Kjører…
+Kjør testene
+Legg til en test
+Hva programmet får
+Hva det skal skrive ut
+Hva det skrev ut
+Temaer
+Finn et tema
+Alle
+Favoritter
+Linje
+gir
+Resultatet er riktig
+(ingenting)
+Ingen test ennå. En test er inndata og svaret du forventer.
+Ingenting her. Prøv en annen farge.

@@ -1,0 +1,52 @@
+en|English|English|
+fr|Français|French|fr
+de|Deutsch|German|de
+es|Español|Spanish|es
+it|Italiano|Italian|it
+pt|Português|Portuguese|pt-br
+nl|Nederlands|Dutch|
+pl|Polski|Polish|pl
+ca|Català|Catalan|
+da|Dansk|Danish|
+sv|Svenska|Swedish|
+nb|Norsk|Norwegian|
+fi|Suomi|Finnish|
+is|Íslenska|Icelandic|
+et|Eesti|Estonian|
+lv|Latviešu|Latvian|
+lt|Lietuvių|Lithuanian|
+cs|Čeština|Czech|cs
+sk|Slovenčina|Slovak|
+sl|Slovenščina|Slovenian|
+hr|Hrvatski|Croatian|
+bs|Bosanski|Bosnian|
+sr|Српски|Serbian|
+mk|Македонски|Macedonian|
+bg|Български|Bulgarian|
+sq|Shqip|Albanian|
+ro|Română|Romanian|
+hu|Magyar|Hungarian|
+el|Ελληνικά|Greek|
+mt|Malti|Maltese|
+ga|Gaeilge|Irish|
+uk|Українська|Ukrainian|
+be|Беларуская|Belarusian|
+ru|Русский|Russian|ru
+tr|Türkçe|Turkish|tr
+zh-cn|简体中文|Chinese (Simplified)|zh-cn
+zh-tw|繁體中文|Chinese (Traditional)|zh-tw
+ja|日本語|Japanese|ja
+ko|한국어|Korean|ko
+hi|हिन्दी|Hindi|
+bn|বাংলা|Bengali|
+ur|اردو|Urdu|
+ar|العربية|Arabic|
+fa|فارسی|Persian|
+he|עברית|Hebrew|
+id|Bahasa Indonesia|Indonesian|
+ms|Bahasa Melayu|Malay|
+vi|Tiếng Việt|Vietnamese|
+th|ไทย|Thai|
+fil|Filipino|Filipino|
+sw|Kiswahili|Swahili|
+ta|தமிழ்|Tamil|

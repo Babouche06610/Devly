@@ -1,0 +1,106 @@
+Home
+Welcome
+Tutorial
+Show me
+Welcome to Devly.
+Three questions, then I show you around.
+Your language
+{0} more
+You and code
+I have never coded
+I know a little
+I code already
+Your look
+Start the tutorial
+Show me what is different
+I will look around alone
+What are we making today?
+Open a folder
+Start a project
+{0} starters
+Continue learning
+Learn to code
+from zero
+Write a new file
+Go on with the tutorial
+Take the tutorial
+everything, explained
+Pick up where you left
+Full moon. You finished every lesson.
+{0} of {1} lessons. The moon lights up as you learn.
+The tutorial
+It stays on the right while you use the real Devly, points at things, and sees when you did them. Start anywhere.
+Short lessons with real code. You write, Devly checks, and tells you what is wrong. It all works offline.
+Continue
+Start
+Guided projects
+One real thing, built step by step. Your code goes on from one step to the next, and at the end you keep it.
+{0} steps
+Start from something that works
+Each starter runs as it is, with a list of things to try next.
+{0} themes
+Ten of them, different every day. One click puts it on.
+See them all
+Surprise me
+Built on Code - OSS
+Find a file or a command
+Open a file
+Clone a repository
+{0} lessons
+Nothing yet. Your folders will wait for you here.
+Exercise of the day
+Theme of the day
+Keys worth knowing
+Go to a file
+Run any command
+Run this file
+Comment a line
+Select the next match
+Move a line
+Go to the definition
+Rename everywhere
+Search in every file
+Open the terminal
+Split the editor
+All the shortcuts
+Show this page when Devly starts
+Done!
+Your turn
+Finish
+Skip
+Next
+Back
+Leave the tutorial
+Check my answer
+Checking…
+Give me a hint
+start this one over
+Still stuck? Show one solution
+That is it.
+Almost. Here is what happened:
+It never stops
+The program stopped on an error
+A loop probably runs forever. Look at what makes it end.
+expected
+got
+Next step
+Next lesson
+Back home
+Keep it in a folder
+Open a program, and test it here with an input and the answer you expect.
+Running…
+Run the tests
+Add a test
+What the program receives
+What it must print
+What it printed
+Themes
+Find a theme
+All
+Favourites
+Line
+gives
+The result is right
+(nothing)
+No test yet. A test is one input and the answer you expect.
+Nothing here. Try another colour.

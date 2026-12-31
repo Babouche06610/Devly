@@ -1,0 +1,106 @@
+Domů
+Vítej
+Průvodce
+Ukaž mi
+Vítej v Devly.
+Tři otázky a pak tě provedu.
+Tvůj jazyk
+dalších {0}
+Ty a kód
+Nikdy jsem neprogramoval
+Něco málo umím
+Už programuji
+Tvůj vzhled
+Spustit průvodce
+Ukaž, co je jinak
+Rozhlédnu se sám
+Co dnes vytvoříme?
+Otevřít složku
+Začít projekt
+Šablony: {0}
+Učit se dál
+Naučit se programovat
+od nuly
+Napsat nový soubor
+Pokračovat v průvodci
+Projít průvodce
+všechno vysvětlené
+Pokračuj tam, kde jsi skončil
+Úplněk. Máš hotové všechny lekce.
+Lekce: {0} z {1}. Měsíc se rozsvěcí, jak se učíš.
+Průvodce
+Zůstává vpravo, zatímco používáš skutečný Devly, ukazuje na věci a pozná, kdy jsi je udělal. Začni, kde chceš.
+Krátké lekce se skutečným kódem. Ty píšeš, Devly kontroluje a řekne, co je špatně. Všechno funguje offline.
+Pokračovat
+Začít
+Projekty krok za krokem
+Jedna skutečná věc, postavená krok za krokem. Tvůj kód pokračuje z kroku na krok a nakonec ti zůstane.
+Kroky: {0}
+Začni něčím, co funguje
+Každá šablona funguje hned a má seznam věcí, které můžeš zkusit dál.
+Motivy: {0}
+Deset z nich, každý den jiné. Jedno kliknutí a je to.
+Zobrazit všechny
+Překvap mě
+Postaveno na Code - OSS
+Najít soubor nebo příkaz
+Otevřít soubor
+Naklonovat repozitář
+Lekce: {0}
+Zatím nic. Tvoje složky tu na tebe počkají.
+Cvičení dne
+Motiv dne
+Klávesy, které se vyplatí znát
+Přejít na soubor
+Spustit libovolný příkaz
+Spustit tento soubor
+Zakomentovat řádek
+Vybrat další výskyt
+Přesunout řádek
+Přejít na definici
+Přejmenovat všude
+Hledat ve všech souborech
+Otevřít terminál
+Rozdělit editor
+Všechny zkratky
+Zobrazit tuto stránku při spuštění Devly
+Hotovo!
+Teď ty
+Dokončit
+Přeskočit
+Další
+Zpět
+Opustit průvodce
+Zkontrolovat odpověď
+Kontroluji…
+Dej mi nápovědu
+začít tuhle znovu
+Pořád nic? Ukaž řešení
+Přesně tak.
+Skoro. Stalo se tohle:
+Nikdy to neskončí
+Program se zastavil na chybě
+Smyčka nejspíš běží donekonečna. Podívej se, co ji má ukončit.
+očekáváno
+získáno
+Další krok
+Další lekce
+Zpět domů
+Nechat si ve složce
+Otevři program a vyzkoušej ho tady se vstupem a očekávanou odpovědí.
+Běží…
+Spustit testy
+Přidat test
+Co program dostane
+Co má vypsat
+Co vypsal
+Motivy
+Najít motiv
+Všechny
+Oblíbené
+Řádek
+dává
+Výsledek je správný
+(nic)
+Zatím žádný test. Test je vstup a odpověď, kterou čekáš.
+Nic tu není. Zkus jinou barvu.

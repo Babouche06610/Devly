@@ -1,0 +1,106 @@
+Start
+Willkommen
+Tutorial
+Zeig es mir
+Willkommen bei Devly.
+Drei Fragen, dann zeige ich dir alles.
+Deine Sprache
+{0} weitere
+Du und Code
+Ich habe noch nie programmiert
+Ich kann ein bisschen
+Ich programmiere schon
+Dein Look
+Tutorial starten
+Zeig mir, was anders ist
+Ich schaue mich allein um
+Was bauen wir heute?
+Ordner öffnen
+Projekt beginnen
+{0} Vorlagen
+Weiterlernen
+Programmieren lernen
+von null
+Neue Datei schreiben
+Tutorial fortsetzen
+Tutorial machen
+alles, erklärt
+Mach da weiter, wo du warst
+Vollmond. Du hast alle Lektionen geschafft.
+{0} von {1} Lektionen. Der Mond wird heller, während du lernst.
+Das Tutorial
+Es bleibt rechts, während du das echte Devly benutzt, zeigt dir die Dinge und merkt, wenn du sie gemacht hast. Fang an, wo du willst.
+Kurze Lektionen mit echtem Code. Du schreibst, Devly prüft und sagt dir, was nicht stimmt. Alles läuft offline.
+Weiter
+Starten
+Geführte Projekte
+Etwas Echtes, Schritt für Schritt gebaut. Dein Code geht von Schritt zu Schritt weiter, und am Ende behältst du ihn.
+{0} Schritte
+Fang mit etwas an, das funktioniert
+Jede Vorlage läuft so, wie sie ist, mit einer Liste von Dingen zum Ausprobieren.
+{0} Themes
+Zehn davon, jeden Tag andere. Ein Klick, und es ist aktiv.
+Alle ansehen
+Überrasch mich
+Gebaut auf Code - OSS
+Datei oder Befehl suchen
+Datei öffnen
+Repository klonen
+{0} Lektionen
+Noch nichts. Deine Ordner warten später hier auf dich.
+Übung des Tages
+Theme des Tages
+Tasten, die sich lohnen
+Zu einer Datei gehen
+Beliebigen Befehl ausführen
+Diese Datei ausführen
+Zeile auskommentieren
+Nächsten Treffer auswählen
+Zeile verschieben
+Zur Definition gehen
+Überall umbenennen
+In allen Dateien suchen
+Terminal öffnen
+Editor teilen
+Alle Tastenkürzel
+Diese Seite beim Start von Devly zeigen
+Geschafft!
+Du bist dran
+Fertig
+Überspringen
+Weiter
+Zurück
+Tutorial verlassen
+Antwort prüfen
+Wird geprüft…
+Gib mir einen Tipp
+diese neu anfangen
+Immer noch fest? Zeig eine Lösung
+Genau so.
+Fast. Das ist passiert:
+Es hört nie auf
+Das Programm hat mit einem Fehler angehalten
+Wahrscheinlich läuft eine Schleife ewig. Schau, was sie beenden soll.
+erwartet
+erhalten
+Nächster Schritt
+Nächste Lektion
+Zurück zum Start
+In einem Ordner behalten
+Öffne ein Programm und teste es hier mit einer Eingabe und der erwarteten Antwort.
+Läuft…
+Tests ausführen
+Test hinzufügen
+Was das Programm bekommt
+Was es ausgeben soll
+Was es ausgegeben hat
+Themes
+Theme suchen
+Alle
+Favoriten
+Zeile
+ergibt
+Das Ergebnis stimmt
+(nichts)
+Noch kein Test. Ein Test ist eine Eingabe und die erwartete Antwort.
+Hier ist nichts. Probier eine andere Farbe.

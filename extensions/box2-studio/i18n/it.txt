@@ -1,0 +1,106 @@
+Home
+Benvenuto
+Tutorial
+Mostramelo
+Benvenuto in Devly.
+Tre domande, poi ti faccio vedere tutto.
+La tua lingua
+altre {0}
+Tu e il codice
+Non ho mai programmato
+Conosco qualcosa
+So già programmare
+Il tuo stile
+Inizia il tutorial
+Mostrami cosa cambia
+Mi guardo intorno da solo
+Cosa creiamo oggi?
+Apri una cartella
+Inizia un progetto
+{0} modelli
+Continua a imparare
+Impara a programmare
+da zero
+Scrivi un nuovo file
+Continua il tutorial
+Segui il tutorial
+tutto, spiegato
+Riprendi da dove eri
+Luna piena. Hai finito tutte le lezioni.
+{0} lezioni su {1}. La luna si illumina mentre impari.
+Il tutorial
+Resta a destra mentre usi il vero Devly, ti indica le cose e vede quando le hai fatte. Inizia da dove vuoi.
+Lezioni brevi con codice vero. Tu scrivi, Devly controlla e ti dice cosa non va. Funziona tutto offline.
+Continua
+Inizia
+Progetti guidati
+Una cosa vera, costruita passo dopo passo. Il tuo codice prosegue da un passo all'altro e alla fine è tuo.
+{0} passi
+Parti da qualcosa che funziona
+Ogni modello funziona così com'è, con una lista di cose da provare dopo.
+{0} temi
+Eccone dieci, diversi ogni giorno. Un clic ed è attivo.
+Vedili tutti
+Sorprendimi
+Costruito su Code - OSS
+Trova un file o un comando
+Apri un file
+Clona un repository
+{0} lezioni
+Ancora niente. Le tue cartelle ti aspetteranno qui.
+Esercizio del giorno
+Tema del giorno
+Tasti da conoscere
+Vai a un file
+Esegui un comando
+Esegui questo file
+Commenta una riga
+Seleziona l'occorrenza successiva
+Sposta una riga
+Vai alla definizione
+Rinomina ovunque
+Cerca in tutti i file
+Apri il terminale
+Dividi l'editor
+Tutte le scorciatoie
+Mostra questa pagina all'avvio di Devly
+Fatto!
+Tocca a te
+Fine
+Salta
+Avanti
+Indietro
+Esci dal tutorial
+Controlla la mia risposta
+Controllo…
+Dammi un indizio
+ricomincia questa
+Ancora bloccato? Mostra una soluzione
+Esatto.
+Quasi. Ecco cosa è successo:
+Non si ferma mai
+Il programma si è fermato per un errore
+Probabilmente un ciclo gira all'infinito. Guarda cosa dovrebbe fermarlo.
+atteso
+ottenuto
+Passo successivo
+Lezione successiva
+Torna alla home
+Tienilo in una cartella
+Apri un programma e provalo qui con un input e la risposta che ti aspetti.
+In corso…
+Esegui i test
+Aggiungi un test
+Cosa riceve il programma
+Cosa deve stampare
+Cosa ha stampato
+Temi
+Cerca un tema
+Tutti
+Preferiti
+Riga
+dà
+Il risultato è giusto
+(niente)
+Ancora nessun test. Un test è un input e la risposta che ti aspetti.
+Qui non c'è niente. Prova un altro colore.

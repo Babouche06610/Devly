@@ -1,0 +1,106 @@
+Domov
+Vitaj
+Sprievodca
+Ukáž mi
+Vitaj v Devly.
+Tri otázky a potom ťa prevediem.
+Tvoj jazyk
+ďalších {0}
+Ty a kód
+Nikdy som neprogramoval
+Niečo málo viem
+Už programujem
+Tvoj vzhľad
+Spustiť sprievodcu
+Ukáž, čo je iné
+Poobzerám sa sám
+Čo dnes vytvoríme?
+Otvoriť priečinok
+Začať projekt
+Šablóny: {0}
+Učiť sa ďalej
+Naučiť sa programovať
+od nuly
+Napísať nový súbor
+Pokračovať v sprievodcovi
+Prejsť sprievodcu
+všetko vysvetlené
+Pokračuj tam, kde si skončil
+Spln. Máš hotové všetky lekcie.
+Lekcie: {0} z {1}. Mesiac sa rozsvecuje, ako sa učíš.
+Sprievodca
+Zostáva vpravo, kým používaš skutočný Devly, ukazuje na veci a vie, kedy si ich spravil. Začni, kde chceš.
+Krátke lekcie so skutočným kódom. Ty píšeš, Devly kontroluje a povie, čo je zle. Všetko funguje offline.
+Pokračovať
+Začať
+Projekty krok za krokom
+Jedna skutočná vec, postavená krok za krokom. Tvoj kód pokračuje z kroku na krok a nakoniec ti zostane.
+Kroky: {0}
+Začni niečím, čo funguje
+Každá šablóna funguje hneď a má zoznam vecí, ktoré môžeš skúsiť ďalej.
+Motívy: {0}
+Desať z nich, každý deň iné. Jedno kliknutie a je to.
+Zobraziť všetky
+Prekvap ma
+Postavené na Code - OSS
+Nájsť súbor alebo príkaz
+Otvoriť súbor
+Naklonovať repozitár
+Lekcie: {0}
+Zatiaľ nič. Tvoje priečinky tu na teba počkajú.
+Cvičenie dňa
+Motív dňa
+Klávesy, ktoré sa oplatí poznať
+Prejsť na súbor
+Spustiť ľubovoľný príkaz
+Spustiť tento súbor
+Zakomentovať riadok
+Vybrať ďalší výskyt
+Presunúť riadok
+Prejsť na definíciu
+Premenovať všade
+Hľadať vo všetkých súboroch
+Otvoriť terminál
+Rozdeliť editor
+Všetky skratky
+Zobraziť túto stránku pri spustení Devly
+Hotovo!
+Teraz ty
+Dokončiť
+Preskočiť
+Ďalej
+Späť
+Opustiť sprievodcu
+Skontrolovať odpoveď
+Kontrolujem…
+Daj mi pomôcku
+začať túto odznova
+Stále nič? Ukáž riešenie
+Presne tak.
+Skoro. Stalo sa toto:
+Nikdy to neskončí
+Program sa zastavil na chybe
+Slučka asi beží donekonečna. Pozri sa, čo ju má ukončiť.
+očakávané
+získané
+Ďalší krok
+Ďalšia lekcia
+Späť domov
+Nechať si v priečinku
+Otvor program a vyskúšaj ho tu so vstupom a očakávanou odpoveďou.
+Beží…
+Spustiť testy
+Pridať test
+Čo program dostane
+Čo má vypísať
+Čo vypísal
+Motívy
+Nájsť motív
+Všetky
+Obľúbené
+Riadok
+dáva
+Výsledok je správny
+(nič)
+Zatiaľ žiadny test. Test je vstup a odpoveď, ktorú čakáš.
+Nič tu nie je. Skús inú farbu.

@@ -1,0 +1,106 @@
+Hem
+Välkommen
+Guide
+Visa mig
+Välkommen till Devly.
+Tre frågor, sedan visar jag dig runt.
+Ditt språk
+{0} till
+Du och kod
+Jag har aldrig kodat
+Jag kan lite
+Jag kodar redan
+Din stil
+Starta guiden
+Visa vad som är annorlunda
+Jag tittar runt själv
+Vad gör vi idag?
+Öppna en mapp
+Starta ett projekt
+{0} mallar
+Fortsätt lära dig
+Lär dig koda
+från noll
+Skriv en ny fil
+Fortsätt med guiden
+Följ guiden
+allt förklarat
+Fortsätt där du slutade
+Fullmåne. Du har klarat alla lektioner.
+{0} av {1} lektioner. Månen lyser upp medan du lär dig.
+Guiden
+Den stannar till höger medan du använder riktiga Devly, pekar på saker och ser när du har gjort dem. Börja var du vill.
+Korta lektioner med riktig kod. Du skriver, Devly kontrollerar och säger vad som är fel. Allt fungerar offline.
+Fortsätt
+Starta
+Guidade projekt
+Något på riktigt, byggt steg för steg. Din kod följer med från steg till steg, och till slut behåller du den.
+{0} steg
+Börja med något som fungerar
+Varje mall fungerar som den är, med en lista på saker att prova sedan.
+{0} teman
+Tio av dem, nya varje dag. Ett klick och det är på.
+Visa alla
+Överraska mig
+Byggt på Code - OSS
+Hitta en fil eller ett kommando
+Öppna en fil
+Klona ett repo
+{0} lektioner
+Inget än. Dina mappar väntar på dig här.
+Dagens övning
+Dagens tema
+Tangenter värda att kunna
+Gå till en fil
+Kör valfritt kommando
+Kör den här filen
+Kommentera en rad
+Markera nästa träff
+Flytta en rad
+Gå till definitionen
+Byt namn överallt
+Sök i alla filer
+Öppna terminalen
+Dela editorn
+Alla kortkommandon
+Visa den här sidan när Devly startar
+Klart!
+Din tur
+Avsluta
+Hoppa över
+Nästa
+Tillbaka
+Lämna guiden
+Kontrollera mitt svar
+Kontrollerar…
+Ge mig en ledtråd
+börja om den här
+Fortfarande fast? Visa en lösning
+Så ska det vara.
+Nästan. Det här hände:
+Det tar aldrig slut
+Programmet stannade på ett fel
+En loop körs nog för evigt. Titta på vad som ska avsluta den.
+förväntat
+fick
+Nästa steg
+Nästa lektion
+Tillbaka hem
+Spara det i en mapp
+Öppna ett program och testa det här med indata och svaret du förväntar dig.
+Kör…
+Kör testerna
+Lägg till ett test
+Vad programmet får
+Vad det ska skriva ut
+Vad det skrev ut
+Teman
+Hitta ett tema
+Alla
+Favoriter
+Rad
+ger
+Resultatet är rätt
+(inget)
+Inget test än. Ett test är indata och svaret du förväntar dig.
+Inget här. Prova en annan färg.

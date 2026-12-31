@@ -1,0 +1,40 @@
+{
+  "nameShort": "Devly",
+  "nameLong": "Devly",
+  "applicationName": "devly",
+  "dataFolderName": ".devly",
+  "win32MutexName": "box2devly",
+  "win32DirName": "Devly",
+  "win32NameVersion": "Devly",
+  "win32RegValueName": "Devly",
+  "win32AppUserModelId": "BOX2Studio.Devly",
+  "win32ShellNameShort": "Devly",
+  "win32x64AppId": "{{6E6B2F5A-3D1C-4E7B-9B3A-0B0C2D5E7F11}",
+  "win32x64UserAppId": "{{A1C4D3E2-7B5F-4C2A-8E9D-1F2A3B4C5D6E}",
+  "win32arm64AppId": "{{0F1E2D3C-4B5A-4968-8776-655443322110}",
+  "win32arm64UserAppId": "{{11223344-5566-4778-8899-AABBCCDDEEFF}",
+  "urlProtocol": "devly",
+  "licenseName": "MIT",
+  "licenseUrl": "https://github.com/microsoft/vscode/blob/main/LICENSE.txt",
+  "reportIssueUrl": "https://discordhub.app",
+  "extensionsGallery": {
+    "serviceUrl": "https://open-vsx.org/vscode/gallery",
+    "itemUrl": "https://open-vsx.org/vscode/item",
+    "extensionUrlTemplate": "https://open-vsx.org/vscode/gallery/{publisher}/{name}/latest",
+    "controlUrl": "",
+    "nlsBaseUrl": ""
+  },
+  "linkProtectionTrustedDomains": [
+    "https://open-vsx.org",
+    "https://discordhub.app",
+    "https://box2-panel.runemodpro.workers.dev",
+    "https://buymeacoffee.com"
+  ],
+  "sharedDataFolderName": ".devly-shared",
+  "serverApplicationName": "devly-server",
+  "serverDataFolderName": ".devly-server",
+  "tunnelApplicationName": "devly-tunnel",
+  "win32TunnelServiceMutex": "box2devly-tunnelservice",
+  "win32TunnelMutex": "box2devly-tunnel",
+  "devlyVersion": "1.3.1"
+}

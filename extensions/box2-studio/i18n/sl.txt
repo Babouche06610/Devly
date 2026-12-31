@@ -1,0 +1,106 @@
+Domov
+Dobrodošli
+Vodnik
+Pokaži mi
+Dobrodošli v Devly.
+Tri vprašanja, potem ti vse razkažem.
+Tvoj jezik
+še {0}
+Ti in koda
+Nikoli še nisem programiral
+Nekaj malega znam
+Že programiram
+Tvoj videz
+Začni vodnik
+Pokaži, kaj je drugače
+Razgledal se bom sam
+Kaj bomo danes ustvarili?
+Odpri mapo
+Začni projekt
+Predloge: {0}
+Nadaljuj z učenjem
+Nauči se programirati
+od začetka
+Napiši novo datoteko
+Nadaljuj vodnik
+Pojdi skozi vodnik
+vse razloženo
+Nadaljuj, kjer si končal
+Polna luna. Opravil si vse lekcije.
+Lekcije: {0} od {1}. Luna se osvetljuje, medtem ko se učiš.
+Vodnik
+Ostane na desni, medtem ko uporabljaš pravi Devly, kaže na stvari in vidi, kdaj jih narediš. Začni, kjer želiš.
+Kratke lekcije s pravo kodo. Ti pišeš, Devly preveri in pove, kaj je narobe. Vse deluje brez povezave.
+Nadaljuj
+Začni
+Vodeni projekti
+Ena prava stvar, zgrajena korak za korakom. Tvoja koda gre iz koraka v korak in na koncu ostane tvoja.
+Koraki: {0}
+Začni z nečim, kar deluje
+Vsaka predloga deluje takoj in ima seznam stvari, ki jih lahko poskusiš.
+Teme: {0}
+Deset jih je, vsak dan drugačne. En klik in je nastavljena.
+Prikaži vse
+Preseneti me
+Zgrajeno na Code - OSS
+Najdi datoteko ali ukaz
+Odpri datoteko
+Kloniraj repozitorij
+Lekcije: {0}
+Še nič. Tvoje mape te bodo čakale tukaj.
+Vaja dneva
+Tema dneva
+Tipke, ki jih je vredno poznati
+Pojdi na datoteko
+Zaženi katerikoli ukaz
+Zaženi to datoteko
+Zakomentiraj vrstico
+Izberi naslednji zadetek
+Premakni vrstico
+Pojdi na definicijo
+Preimenuj povsod
+Išči v vseh datotekah
+Odpri terminal
+Razdeli urejevalnik
+Vse bližnjice
+Pokaži to stran ob zagonu Devly
+Opravljeno!
+Ti si na vrsti
+Končaj
+Preskoči
+Naprej
+Nazaj
+Zapusti vodnik
+Preveri moj odgovor
+Preverjam…
+Daj mi namig
+začni to znova
+Še vedno ne gre? Pokaži rešitev
+Tako je.
+Skoraj. Zgodilo se je to:
+Nikoli se ne ustavi
+Program se je ustavil zaradi napake
+Zanka verjetno teče v neskončnost. Poglej, kaj bi jo moralo ustaviti.
+pričakovano
+dobljeno
+Naslednji korak
+Naslednja lekcija
+Nazaj domov
+Obdrži v mapi
+Odpri program in ga tukaj preizkusi z vhodom in pričakovanim odgovorom.
+Teče…
+Zaženi teste
+Dodaj test
+Kaj program dobi
+Kaj mora izpisati
+Kaj je izpisal
+Teme
+Najdi temo
+Vse
+Priljubljene
+Vrstica
+da
+Rezultat je pravilen
+(nič)
+Testov še ni. Test je vhod in odgovor, ki ga pričakuješ.
+Tukaj ni ničesar. Poskusi drugo barvo.

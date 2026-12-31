@@ -1,0 +1,1938 @@
+{
+ "name": "box2-themes",
+ "displayName": "BOX² Themes",
+ "description": "320 themes drawn for Devly by BOX² Studio",
+ "version": "1.0.0",
+ "publisher": "box2studio",
+ "license": "MIT",
+ "engines": {
+  "vscode": "*"
+ },
+ "categories": [
+  "Themes"
+ ],
+ "contributes": {
+  "themes": [
+   {
+    "id": "Tidepool Night",
+    "label": "Tidepool Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/tidepool-night.json"
+   },
+   {
+    "id": "Night Market Night",
+    "label": "Night Market Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/night-market-night.json"
+   },
+   {
+    "id": "Fig Tree Night",
+    "label": "Fig Tree Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/fig-tree-night.json"
+   },
+   {
+    "id": "Lighthouse Night",
+    "label": "Lighthouse Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/lighthouse-night.json"
+   },
+   {
+    "id": "Copper Mine Night",
+    "label": "Copper Mine Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/copper-mine-night.json"
+   },
+   {
+    "id": "Moss Garden Night",
+    "label": "Moss Garden Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/moss-garden-night.json"
+   },
+   {
+    "id": "Paper Lantern Night",
+    "label": "Paper Lantern Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/paper-lantern-night.json"
+   },
+   {
+    "id": "Winter Bus Night",
+    "label": "Winter Bus Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/winter-bus-night.json"
+   },
+   {
+    "id": "Sour Cherry Night",
+    "label": "Sour Cherry Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/sour-cherry-night.json"
+   },
+   {
+    "id": "Old Cinema Night",
+    "label": "Old Cinema Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/old-cinema-night.json"
+   },
+   {
+    "id": "Coral Reef Night",
+    "label": "Coral Reef Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/coral-reef-night.json"
+   },
+   {
+    "id": "Lavender Farm Night",
+    "label": "Lavender Farm Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/lavender-farm-night.json"
+   },
+   {
+    "id": "Swimming Pool Night",
+    "label": "Swimming Pool Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/swimming-pool-night.json"
+   },
+   {
+    "id": "Rust Belt Night",
+    "label": "Rust Belt Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/rust-belt-night.json"
+   },
+   {
+    "id": "Greenhouse Night",
+    "label": "Greenhouse Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/greenhouse-night.json"
+   },
+   {
+    "id": "Neon Alley Night",
+    "label": "Neon Alley Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/neon-alley-night.json"
+   },
+   {
+    "id": "Tangerine Night",
+    "label": "Tangerine Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/tangerine-night.json"
+   },
+   {
+    "id": "Polar Station Night",
+    "label": "Polar Station Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/polar-station-night.json"
+   },
+   {
+    "id": "Vinyl Room Night",
+    "label": "Vinyl Room Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/vinyl-room-night.json"
+   },
+   {
+    "id": "Blueprint Night",
+    "label": "Blueprint Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/blueprint-night.json"
+   },
+   {
+    "id": "Tea House Night",
+    "label": "Tea House Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/tea-house-night.json"
+   },
+   {
+    "id": "Midnight Tram Night",
+    "label": "Midnight Tram Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/midnight-tram-night.json"
+   },
+   {
+    "id": "Watermelon Night",
+    "label": "Watermelon Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/watermelon-night.json"
+   },
+   {
+    "id": "Dust Storm Night",
+    "label": "Dust Storm Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/dust-storm-night.json"
+   },
+   {
+    "id": "Orchid Night",
+    "label": "Orchid Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/orchid-night.json"
+   },
+   {
+    "id": "Harbour Night",
+    "label": "Harbour Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/harbour-night.json"
+   },
+   {
+    "id": "Pinball Night",
+    "label": "Pinball Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/pinball-night.json"
+   },
+   {
+    "id": "Olive Grove Night",
+    "label": "Olive Grove Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/olive-grove-night.json"
+   },
+   {
+    "id": "Aurora Night",
+    "label": "Aurora Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/aurora-night.json"
+   },
+   {
+    "id": "Brick Lane Night",
+    "label": "Brick Lane Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/brick-lane-night.json"
+   },
+   {
+    "id": "Raincoat Night",
+    "label": "Raincoat Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/raincoat-night.json"
+   },
+   {
+    "id": "Deep Lake Night",
+    "label": "Deep Lake Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/deep-lake-night.json"
+   },
+   {
+    "id": "Bubblegum Night",
+    "label": "Bubblegum Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/bubblegum-night.json"
+   },
+   {
+    "id": "Campfire Night",
+    "label": "Campfire Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/campfire-night.json"
+   },
+   {
+    "id": "Silver Birch Night",
+    "label": "Silver Birch Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/silver-birch-night.json"
+   },
+   {
+    "id": "Jazz Club Night",
+    "label": "Jazz Club Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/jazz-club-night.json"
+   },
+   {
+    "id": "Kiwi Night",
+    "label": "Kiwi Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/kiwi-night.json"
+   },
+   {
+    "id": "Sailor Night",
+    "label": "Sailor Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/sailor-night.json"
+   },
+   {
+    "id": "Hot Springs Night",
+    "label": "Hot Springs Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/hot-springs-night.json"
+   },
+   {
+    "id": "Quiet Library Night",
+    "label": "Quiet Library Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/quiet-library-night.json"
+   },
+   {
+    "id": "Arcade Night",
+    "label": "Arcade Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/arcade-night.json"
+   },
+   {
+    "id": "Peach Fuzz Night",
+    "label": "Peach Fuzz Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/peach-fuzz-night.json"
+   },
+   {
+    "id": "Storm Glass Night",
+    "label": "Storm Glass Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/storm-glass-night.json"
+   },
+   {
+    "id": "Cactus Night",
+    "label": "Cactus Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/cactus-night.json"
+   },
+   {
+    "id": "Velvet Night",
+    "label": "Velvet Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/velvet-night.json"
+   },
+   {
+    "id": "Snow Fox Night",
+    "label": "Snow Fox Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/snow-fox-night.json"
+   },
+   {
+    "id": "Honeycomb Night",
+    "label": "Honeycomb Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/honeycomb-night.json"
+   },
+   {
+    "id": "Metro Night",
+    "label": "Metro Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/metro-night.json"
+   },
+   {
+    "id": "Rose Quartz Night",
+    "label": "Rose Quartz Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/rose-quartz-night.json"
+   },
+   {
+    "id": "Submarine Night",
+    "label": "Submarine Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/submarine-night.json"
+   },
+   {
+    "id": "Papaya Night",
+    "label": "Papaya Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/papaya-night.json"
+   },
+   {
+    "id": "Observatory Night",
+    "label": "Observatory Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/observatory-night.json"
+   },
+   {
+    "id": "Clay Night",
+    "label": "Clay Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/clay-night.json"
+   },
+   {
+    "id": "Electric Eel Night",
+    "label": "Electric Eel Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/electric-eel-night.json"
+   },
+   {
+    "id": "Plum Jam Night",
+    "label": "Plum Jam Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/plum-jam-night.json"
+   },
+   {
+    "id": "Meadow Night",
+    "label": "Meadow Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/meadow-night.json"
+   },
+   {
+    "id": "Ink Well Night",
+    "label": "Ink Well Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/ink-well-night.json"
+   },
+   {
+    "id": "Sunday Morning Night",
+    "label": "Sunday Morning Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/sunday-morning-night.json"
+   },
+   {
+    "id": "Radio Tower Night",
+    "label": "Radio Tower Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/radio-tower-night.json"
+   },
+   {
+    "id": "Glacier Night",
+    "label": "Glacier Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/glacier-night.json"
+   },
+   {
+    "id": "Marigold Night",
+    "label": "Marigold Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/marigold-night.json"
+   },
+   {
+    "id": "Subtropic Night",
+    "label": "Subtropic Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/subtropic-night.json"
+   },
+   {
+    "id": "Chalkboard Night",
+    "label": "Chalkboard Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/chalkboard-night.json"
+   },
+   {
+    "id": "Overnight Train Night",
+    "label": "Overnight Train Night",
+    "uiTheme": "vs-dark",
+    "path": "./themes/overnight-train-night.json"
+   },
+   {
+    "id": "Tidepool Dusk",
+    "label": "Tidepool Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/tidepool-dusk.json"
+   },
+   {
+    "id": "Night Market Dusk",
+    "label": "Night Market Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/night-market-dusk.json"
+   },
+   {
+    "id": "Fig Tree Dusk",
+    "label": "Fig Tree Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/fig-tree-dusk.json"
+   },
+   {
+    "id": "Lighthouse Dusk",
+    "label": "Lighthouse Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/lighthouse-dusk.json"
+   },
+   {
+    "id": "Copper Mine Dusk",
+    "label": "Copper Mine Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/copper-mine-dusk.json"
+   },
+   {
+    "id": "Moss Garden Dusk",
+    "label": "Moss Garden Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/moss-garden-dusk.json"
+   },
+   {
+    "id": "Paper Lantern Dusk",
+    "label": "Paper Lantern Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/paper-lantern-dusk.json"
+   },
+   {
+    "id": "Winter Bus Dusk",
+    "label": "Winter Bus Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/winter-bus-dusk.json"
+   },
+   {
+    "id": "Sour Cherry Dusk",
+    "label": "Sour Cherry Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/sour-cherry-dusk.json"
+   },
+   {
+    "id": "Old Cinema Dusk",
+    "label": "Old Cinema Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/old-cinema-dusk.json"
+   },
+   {
+    "id": "Coral Reef Dusk",
+    "label": "Coral Reef Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/coral-reef-dusk.json"
+   },
+   {
+    "id": "Lavender Farm Dusk",
+    "label": "Lavender Farm Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/lavender-farm-dusk.json"
+   },
+   {
+    "id": "Swimming Pool Dusk",
+    "label": "Swimming Pool Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/swimming-pool-dusk.json"
+   },
+   {
+    "id": "Rust Belt Dusk",
+    "label": "Rust Belt Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/rust-belt-dusk.json"
+   },
+   {
+    "id": "Greenhouse Dusk",
+    "label": "Greenhouse Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/greenhouse-dusk.json"
+   },
+   {
+    "id": "Neon Alley Dusk",
+    "label": "Neon Alley Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/neon-alley-dusk.json"
+   },
+   {
+    "id": "Tangerine Dusk",
+    "label": "Tangerine Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/tangerine-dusk.json"
+   },
+   {
+    "id": "Polar Station Dusk",
+    "label": "Polar Station Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/polar-station-dusk.json"
+   },
+   {
+    "id": "Vinyl Room Dusk",
+    "label": "Vinyl Room Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/vinyl-room-dusk.json"
+   },
+   {
+    "id": "Blueprint Dusk",
+    "label": "Blueprint Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/blueprint-dusk.json"
+   },
+   {
+    "id": "Tea House Dusk",
+    "label": "Tea House Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/tea-house-dusk.json"
+   },
+   {
+    "id": "Midnight Tram Dusk",
+    "label": "Midnight Tram Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/midnight-tram-dusk.json"
+   },
+   {
+    "id": "Watermelon Dusk",
+    "label": "Watermelon Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/watermelon-dusk.json"
+   },
+   {
+    "id": "Dust Storm Dusk",
+    "label": "Dust Storm Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/dust-storm-dusk.json"
+   },
+   {
+    "id": "Orchid Dusk",
+    "label": "Orchid Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/orchid-dusk.json"
+   },
+   {
+    "id": "Harbour Dusk",
+    "label": "Harbour Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/harbour-dusk.json"
+   },
+   {
+    "id": "Pinball Dusk",
+    "label": "Pinball Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/pinball-dusk.json"
+   },
+   {
+    "id": "Olive Grove Dusk",
+    "label": "Olive Grove Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/olive-grove-dusk.json"
+   },
+   {
+    "id": "Aurora Dusk",
+    "label": "Aurora Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/aurora-dusk.json"
+   },
+   {
+    "id": "Brick Lane Dusk",
+    "label": "Brick Lane Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/brick-lane-dusk.json"
+   },
+   {
+    "id": "Raincoat Dusk",
+    "label": "Raincoat Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/raincoat-dusk.json"
+   },
+   {
+    "id": "Deep Lake Dusk",
+    "label": "Deep Lake Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/deep-lake-dusk.json"
+   },
+   {
+    "id": "Bubblegum Dusk",
+    "label": "Bubblegum Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/bubblegum-dusk.json"
+   },
+   {
+    "id": "Campfire Dusk",
+    "label": "Campfire Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/campfire-dusk.json"
+   },
+   {
+    "id": "Silver Birch Dusk",
+    "label": "Silver Birch Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/silver-birch-dusk.json"
+   },
+   {
+    "id": "Jazz Club Dusk",
+    "label": "Jazz Club Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/jazz-club-dusk.json"
+   },
+   {
+    "id": "Kiwi Dusk",
+    "label": "Kiwi Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/kiwi-dusk.json"
+   },
+   {
+    "id": "Sailor Dusk",
+    "label": "Sailor Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/sailor-dusk.json"
+   },
+   {
+    "id": "Hot Springs Dusk",
+    "label": "Hot Springs Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/hot-springs-dusk.json"
+   },
+   {
+    "id": "Quiet Library Dusk",
+    "label": "Quiet Library Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/quiet-library-dusk.json"
+   },
+   {
+    "id": "Arcade Dusk",
+    "label": "Arcade Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/arcade-dusk.json"
+   },
+   {
+    "id": "Peach Fuzz Dusk",
+    "label": "Peach Fuzz Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/peach-fuzz-dusk.json"
+   },
+   {
+    "id": "Storm Glass Dusk",
+    "label": "Storm Glass Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/storm-glass-dusk.json"
+   },
+   {
+    "id": "Cactus Dusk",
+    "label": "Cactus Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/cactus-dusk.json"
+   },
+   {
+    "id": "Velvet Dusk",
+    "label": "Velvet Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/velvet-dusk.json"
+   },
+   {
+    "id": "Snow Fox Dusk",
+    "label": "Snow Fox Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/snow-fox-dusk.json"
+   },
+   {
+    "id": "Honeycomb Dusk",
+    "label": "Honeycomb Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/honeycomb-dusk.json"
+   },
+   {
+    "id": "Metro Dusk",
+    "label": "Metro Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/metro-dusk.json"
+   },
+   {
+    "id": "Rose Quartz Dusk",
+    "label": "Rose Quartz Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/rose-quartz-dusk.json"
+   },
+   {
+    "id": "Submarine Dusk",
+    "label": "Submarine Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/submarine-dusk.json"
+   },
+   {
+    "id": "Papaya Dusk",
+    "label": "Papaya Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/papaya-dusk.json"
+   },
+   {
+    "id": "Observatory Dusk",
+    "label": "Observatory Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/observatory-dusk.json"
+   },
+   {
+    "id": "Clay Dusk",
+    "label": "Clay Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/clay-dusk.json"
+   },
+   {
+    "id": "Electric Eel Dusk",
+    "label": "Electric Eel Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/electric-eel-dusk.json"
+   },
+   {
+    "id": "Plum Jam Dusk",
+    "label": "Plum Jam Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/plum-jam-dusk.json"
+   },
+   {
+    "id": "Meadow Dusk",
+    "label": "Meadow Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/meadow-dusk.json"
+   },
+   {
+    "id": "Ink Well Dusk",
+    "label": "Ink Well Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/ink-well-dusk.json"
+   },
+   {
+    "id": "Sunday Morning Dusk",
+    "label": "Sunday Morning Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/sunday-morning-dusk.json"
+   },
+   {
+    "id": "Radio Tower Dusk",
+    "label": "Radio Tower Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/radio-tower-dusk.json"
+   },
+   {
+    "id": "Glacier Dusk",
+    "label": "Glacier Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/glacier-dusk.json"
+   },
+   {
+    "id": "Marigold Dusk",
+    "label": "Marigold Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/marigold-dusk.json"
+   },
+   {
+    "id": "Subtropic Dusk",
+    "label": "Subtropic Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/subtropic-dusk.json"
+   },
+   {
+    "id": "Chalkboard Dusk",
+    "label": "Chalkboard Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/chalkboard-dusk.json"
+   },
+   {
+    "id": "Overnight Train Dusk",
+    "label": "Overnight Train Dusk",
+    "uiTheme": "vs-dark",
+    "path": "./themes/overnight-train-dusk.json"
+   },
+   {
+    "id": "Tidepool Abyss",
+    "label": "Tidepool Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/tidepool-abyss.json"
+   },
+   {
+    "id": "Night Market Abyss",
+    "label": "Night Market Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/night-market-abyss.json"
+   },
+   {
+    "id": "Fig Tree Abyss",
+    "label": "Fig Tree Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/fig-tree-abyss.json"
+   },
+   {
+    "id": "Lighthouse Abyss",
+    "label": "Lighthouse Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/lighthouse-abyss.json"
+   },
+   {
+    "id": "Copper Mine Abyss",
+    "label": "Copper Mine Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/copper-mine-abyss.json"
+   },
+   {
+    "id": "Moss Garden Abyss",
+    "label": "Moss Garden Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/moss-garden-abyss.json"
+   },
+   {
+    "id": "Paper Lantern Abyss",
+    "label": "Paper Lantern Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/paper-lantern-abyss.json"
+   },
+   {
+    "id": "Winter Bus Abyss",
+    "label": "Winter Bus Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/winter-bus-abyss.json"
+   },
+   {
+    "id": "Sour Cherry Abyss",
+    "label": "Sour Cherry Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/sour-cherry-abyss.json"
+   },
+   {
+    "id": "Old Cinema Abyss",
+    "label": "Old Cinema Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/old-cinema-abyss.json"
+   },
+   {
+    "id": "Coral Reef Abyss",
+    "label": "Coral Reef Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/coral-reef-abyss.json"
+   },
+   {
+    "id": "Lavender Farm Abyss",
+    "label": "Lavender Farm Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/lavender-farm-abyss.json"
+   },
+   {
+    "id": "Swimming Pool Abyss",
+    "label": "Swimming Pool Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/swimming-pool-abyss.json"
+   },
+   {
+    "id": "Rust Belt Abyss",
+    "label": "Rust Belt Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/rust-belt-abyss.json"
+   },
+   {
+    "id": "Greenhouse Abyss",
+    "label": "Greenhouse Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/greenhouse-abyss.json"
+   },
+   {
+    "id": "Neon Alley Abyss",
+    "label": "Neon Alley Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/neon-alley-abyss.json"
+   },
+   {
+    "id": "Tangerine Abyss",
+    "label": "Tangerine Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/tangerine-abyss.json"
+   },
+   {
+    "id": "Polar Station Abyss",
+    "label": "Polar Station Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/polar-station-abyss.json"
+   },
+   {
+    "id": "Vinyl Room Abyss",
+    "label": "Vinyl Room Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/vinyl-room-abyss.json"
+   },
+   {
+    "id": "Blueprint Abyss",
+    "label": "Blueprint Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/blueprint-abyss.json"
+   },
+   {
+    "id": "Tea House Abyss",
+    "label": "Tea House Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/tea-house-abyss.json"
+   },
+   {
+    "id": "Midnight Tram Abyss",
+    "label": "Midnight Tram Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/midnight-tram-abyss.json"
+   },
+   {
+    "id": "Watermelon Abyss",
+    "label": "Watermelon Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/watermelon-abyss.json"
+   },
+   {
+    "id": "Dust Storm Abyss",
+    "label": "Dust Storm Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/dust-storm-abyss.json"
+   },
+   {
+    "id": "Orchid Abyss",
+    "label": "Orchid Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/orchid-abyss.json"
+   },
+   {
+    "id": "Harbour Abyss",
+    "label": "Harbour Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/harbour-abyss.json"
+   },
+   {
+    "id": "Pinball Abyss",
+    "label": "Pinball Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/pinball-abyss.json"
+   },
+   {
+    "id": "Olive Grove Abyss",
+    "label": "Olive Grove Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/olive-grove-abyss.json"
+   },
+   {
+    "id": "Aurora Abyss",
+    "label": "Aurora Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/aurora-abyss.json"
+   },
+   {
+    "id": "Brick Lane Abyss",
+    "label": "Brick Lane Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/brick-lane-abyss.json"
+   },
+   {
+    "id": "Raincoat Abyss",
+    "label": "Raincoat Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/raincoat-abyss.json"
+   },
+   {
+    "id": "Deep Lake Abyss",
+    "label": "Deep Lake Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/deep-lake-abyss.json"
+   },
+   {
+    "id": "Bubblegum Abyss",
+    "label": "Bubblegum Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/bubblegum-abyss.json"
+   },
+   {
+    "id": "Campfire Abyss",
+    "label": "Campfire Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/campfire-abyss.json"
+   },
+   {
+    "id": "Silver Birch Abyss",
+    "label": "Silver Birch Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/silver-birch-abyss.json"
+   },
+   {
+    "id": "Jazz Club Abyss",
+    "label": "Jazz Club Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/jazz-club-abyss.json"
+   },
+   {
+    "id": "Kiwi Abyss",
+    "label": "Kiwi Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/kiwi-abyss.json"
+   },
+   {
+    "id": "Sailor Abyss",
+    "label": "Sailor Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/sailor-abyss.json"
+   },
+   {
+    "id": "Hot Springs Abyss",
+    "label": "Hot Springs Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/hot-springs-abyss.json"
+   },
+   {
+    "id": "Quiet Library Abyss",
+    "label": "Quiet Library Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/quiet-library-abyss.json"
+   },
+   {
+    "id": "Arcade Abyss",
+    "label": "Arcade Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/arcade-abyss.json"
+   },
+   {
+    "id": "Peach Fuzz Abyss",
+    "label": "Peach Fuzz Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/peach-fuzz-abyss.json"
+   },
+   {
+    "id": "Storm Glass Abyss",
+    "label": "Storm Glass Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/storm-glass-abyss.json"
+   },
+   {
+    "id": "Cactus Abyss",
+    "label": "Cactus Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/cactus-abyss.json"
+   },
+   {
+    "id": "Velvet Abyss",
+    "label": "Velvet Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/velvet-abyss.json"
+   },
+   {
+    "id": "Snow Fox Abyss",
+    "label": "Snow Fox Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/snow-fox-abyss.json"
+   },
+   {
+    "id": "Honeycomb Abyss",
+    "label": "Honeycomb Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/honeycomb-abyss.json"
+   },
+   {
+    "id": "Metro Abyss",
+    "label": "Metro Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/metro-abyss.json"
+   },
+   {
+    "id": "Rose Quartz Abyss",
+    "label": "Rose Quartz Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/rose-quartz-abyss.json"
+   },
+   {
+    "id": "Submarine Abyss",
+    "label": "Submarine Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/submarine-abyss.json"
+   },
+   {
+    "id": "Papaya Abyss",
+    "label": "Papaya Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/papaya-abyss.json"
+   },
+   {
+    "id": "Observatory Abyss",
+    "label": "Observatory Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/observatory-abyss.json"
+   },
+   {
+    "id": "Clay Abyss",
+    "label": "Clay Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/clay-abyss.json"
+   },
+   {
+    "id": "Electric Eel Abyss",
+    "label": "Electric Eel Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/electric-eel-abyss.json"
+   },
+   {
+    "id": "Plum Jam Abyss",
+    "label": "Plum Jam Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/plum-jam-abyss.json"
+   },
+   {
+    "id": "Meadow Abyss",
+    "label": "Meadow Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/meadow-abyss.json"
+   },
+   {
+    "id": "Ink Well Abyss",
+    "label": "Ink Well Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/ink-well-abyss.json"
+   },
+   {
+    "id": "Sunday Morning Abyss",
+    "label": "Sunday Morning Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/sunday-morning-abyss.json"
+   },
+   {
+    "id": "Radio Tower Abyss",
+    "label": "Radio Tower Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/radio-tower-abyss.json"
+   },
+   {
+    "id": "Glacier Abyss",
+    "label": "Glacier Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/glacier-abyss.json"
+   },
+   {
+    "id": "Marigold Abyss",
+    "label": "Marigold Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/marigold-abyss.json"
+   },
+   {
+    "id": "Subtropic Abyss",
+    "label": "Subtropic Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/subtropic-abyss.json"
+   },
+   {
+    "id": "Chalkboard Abyss",
+    "label": "Chalkboard Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/chalkboard-abyss.json"
+   },
+   {
+    "id": "Overnight Train Abyss",
+    "label": "Overnight Train Abyss",
+    "uiTheme": "vs-dark",
+    "path": "./themes/overnight-train-abyss.json"
+   },
+   {
+    "id": "Tidepool Paper",
+    "label": "Tidepool Paper",
+    "uiTheme": "vs",
+    "path": "./themes/tidepool-paper.json"
+   },
+   {
+    "id": "Night Market Paper",
+    "label": "Night Market Paper",
+    "uiTheme": "vs",
+    "path": "./themes/night-market-paper.json"
+   },
+   {
+    "id": "Fig Tree Paper",
+    "label": "Fig Tree Paper",
+    "uiTheme": "vs",
+    "path": "./themes/fig-tree-paper.json"
+   },
+   {
+    "id": "Lighthouse Paper",
+    "label": "Lighthouse Paper",
+    "uiTheme": "vs",
+    "path": "./themes/lighthouse-paper.json"
+   },
+   {
+    "id": "Copper Mine Paper",
+    "label": "Copper Mine Paper",
+    "uiTheme": "vs",
+    "path": "./themes/copper-mine-paper.json"
+   },
+   {
+    "id": "Moss Garden Paper",
+    "label": "Moss Garden Paper",
+    "uiTheme": "vs",
+    "path": "./themes/moss-garden-paper.json"
+   },
+   {
+    "id": "Paper Lantern Paper",
+    "label": "Paper Lantern Paper",
+    "uiTheme": "vs",
+    "path": "./themes/paper-lantern-paper.json"
+   },
+   {
+    "id": "Winter Bus Paper",
+    "label": "Winter Bus Paper",
+    "uiTheme": "vs",
+    "path": "./themes/winter-bus-paper.json"
+   },
+   {
+    "id": "Sour Cherry Paper",
+    "label": "Sour Cherry Paper",
+    "uiTheme": "vs",
+    "path": "./themes/sour-cherry-paper.json"
+   },
+   {
+    "id": "Old Cinema Paper",
+    "label": "Old Cinema Paper",
+    "uiTheme": "vs",
+    "path": "./themes/old-cinema-paper.json"
+   },
+   {
+    "id": "Coral Reef Paper",
+    "label": "Coral Reef Paper",
+    "uiTheme": "vs",
+    "path": "./themes/coral-reef-paper.json"
+   },
+   {
+    "id": "Lavender Farm Paper",
+    "label": "Lavender Farm Paper",
+    "uiTheme": "vs",
+    "path": "./themes/lavender-farm-paper.json"
+   },
+   {
+    "id": "Swimming Pool Paper",
+    "label": "Swimming Pool Paper",
+    "uiTheme": "vs",
+    "path": "./themes/swimming-pool-paper.json"
+   },
+   {
+    "id": "Rust Belt Paper",
+    "label": "Rust Belt Paper",
+    "uiTheme": "vs",
+    "path": "./themes/rust-belt-paper.json"
+   },
+   {
+    "id": "Greenhouse Paper",
+    "label": "Greenhouse Paper",
+    "uiTheme": "vs",
+    "path": "./themes/greenhouse-paper.json"
+   },
+   {
+    "id": "Neon Alley Paper",
+    "label": "Neon Alley Paper",
+    "uiTheme": "vs",
+    "path": "./themes/neon-alley-paper.json"
+   },
+   {
+    "id": "Tangerine Paper",
+    "label": "Tangerine Paper",
+    "uiTheme": "vs",
+    "path": "./themes/tangerine-paper.json"
+   },
+   {
+    "id": "Polar Station Paper",
+    "label": "Polar Station Paper",
+    "uiTheme": "vs",
+    "path": "./themes/polar-station-paper.json"
+   },
+   {
+    "id": "Vinyl Room Paper",
+    "label": "Vinyl Room Paper",
+    "uiTheme": "vs",
+    "path": "./themes/vinyl-room-paper.json"
+   },
+   {
+    "id": "Blueprint Paper",
+    "label": "Blueprint Paper",
+    "uiTheme": "vs",
+    "path": "./themes/blueprint-paper.json"
+   },
+   {
+    "id": "Tea House Paper",
+    "label": "Tea House Paper",
+    "uiTheme": "vs",
+    "path": "./themes/tea-house-paper.json"
+   },
+   {
+    "id": "Midnight Tram Paper",
+    "label": "Midnight Tram Paper",
+    "uiTheme": "vs",
+    "path": "./themes/midnight-tram-paper.json"
+   },
+   {
+    "id": "Watermelon Paper",
+    "label": "Watermelon Paper",
+    "uiTheme": "vs",
+    "path": "./themes/watermelon-paper.json"
+   },
+   {
+    "id": "Dust Storm Paper",
+    "label": "Dust Storm Paper",
+    "uiTheme": "vs",
+    "path": "./themes/dust-storm-paper.json"
+   },
+   {
+    "id": "Orchid Paper",
+    "label": "Orchid Paper",
+    "uiTheme": "vs",
+    "path": "./themes/orchid-paper.json"
+   },
+   {
+    "id": "Harbour Paper",
+    "label": "Harbour Paper",
+    "uiTheme": "vs",
+    "path": "./themes/harbour-paper.json"
+   },
+   {
+    "id": "Pinball Paper",
+    "label": "Pinball Paper",
+    "uiTheme": "vs",
+    "path": "./themes/pinball-paper.json"
+   },
+   {
+    "id": "Olive Grove Paper",
+    "label": "Olive Grove Paper",
+    "uiTheme": "vs",
+    "path": "./themes/olive-grove-paper.json"
+   },
+   {
+    "id": "Aurora Paper",
+    "label": "Aurora Paper",
+    "uiTheme": "vs",
+    "path": "./themes/aurora-paper.json"
+   },
+   {
+    "id": "Brick Lane Paper",
+    "label": "Brick Lane Paper",
+    "uiTheme": "vs",
+    "path": "./themes/brick-lane-paper.json"
+   },
+   {
+    "id": "Raincoat Paper",
+    "label": "Raincoat Paper",
+    "uiTheme": "vs",
+    "path": "./themes/raincoat-paper.json"
+   },
+   {
+    "id": "Deep Lake Paper",
+    "label": "Deep Lake Paper",
+    "uiTheme": "vs",
+    "path": "./themes/deep-lake-paper.json"
+   },
+   {
+    "id": "Bubblegum Paper",
+    "label": "Bubblegum Paper",
+    "uiTheme": "vs",
+    "path": "./themes/bubblegum-paper.json"
+   },
+   {
+    "id": "Campfire Paper",
+    "label": "Campfire Paper",
+    "uiTheme": "vs",
+    "path": "./themes/campfire-paper.json"
+   },
+   {
+    "id": "Silver Birch Paper",
+    "label": "Silver Birch Paper",
+    "uiTheme": "vs",
+    "path": "./themes/silver-birch-paper.json"
+   },
+   {
+    "id": "Jazz Club Paper",
+    "label": "Jazz Club Paper",
+    "uiTheme": "vs",
+    "path": "./themes/jazz-club-paper.json"
+   },
+   {
+    "id": "Kiwi Paper",
+    "label": "Kiwi Paper",
+    "uiTheme": "vs",
+    "path": "./themes/kiwi-paper.json"
+   },
+   {
+    "id": "Sailor Paper",
+    "label": "Sailor Paper",
+    "uiTheme": "vs",
+    "path": "./themes/sailor-paper.json"
+   },
+   {
+    "id": "Hot Springs Paper",
+    "label": "Hot Springs Paper",
+    "uiTheme": "vs",
+    "path": "./themes/hot-springs-paper.json"
+   },
+   {
+    "id": "Quiet Library Paper",
+    "label": "Quiet Library Paper",
+    "uiTheme": "vs",
+    "path": "./themes/quiet-library-paper.json"
+   },
+   {
+    "id": "Arcade Paper",
+    "label": "Arcade Paper",
+    "uiTheme": "vs",
+    "path": "./themes/arcade-paper.json"
+   },
+   {
+    "id": "Peach Fuzz Paper",
+    "label": "Peach Fuzz Paper",
+    "uiTheme": "vs",
+    "path": "./themes/peach-fuzz-paper.json"
+   },
+   {
+    "id": "Storm Glass Paper",
+    "label": "Storm Glass Paper",
+    "uiTheme": "vs",
+    "path": "./themes/storm-glass-paper.json"
+   },
+   {
+    "id": "Cactus Paper",
+    "label": "Cactus Paper",
+    "uiTheme": "vs",
+    "path": "./themes/cactus-paper.json"
+   },
+   {
+    "id": "Velvet Paper",
+    "label": "Velvet Paper",
+    "uiTheme": "vs",
+    "path": "./themes/velvet-paper.json"
+   },
+   {
+    "id": "Snow Fox Paper",
+    "label": "Snow Fox Paper",
+    "uiTheme": "vs",
+    "path": "./themes/snow-fox-paper.json"
+   },
+   {
+    "id": "Honeycomb Paper",
+    "label": "Honeycomb Paper",
+    "uiTheme": "vs",
+    "path": "./themes/honeycomb-paper.json"
+   },
+   {
+    "id": "Metro Paper",
+    "label": "Metro Paper",
+    "uiTheme": "vs",
+    "path": "./themes/metro-paper.json"
+   },
+   {
+    "id": "Rose Quartz Paper",
+    "label": "Rose Quartz Paper",
+    "uiTheme": "vs",
+    "path": "./themes/rose-quartz-paper.json"
+   },
+   {
+    "id": "Submarine Paper",
+    "label": "Submarine Paper",
+    "uiTheme": "vs",
+    "path": "./themes/submarine-paper.json"
+   },
+   {
+    "id": "Papaya Paper",
+    "label": "Papaya Paper",
+    "uiTheme": "vs",
+    "path": "./themes/papaya-paper.json"
+   },
+   {
+    "id": "Observatory Paper",
+    "label": "Observatory Paper",
+    "uiTheme": "vs",
+    "path": "./themes/observatory-paper.json"
+   },
+   {
+    "id": "Clay Paper",
+    "label": "Clay Paper",
+    "uiTheme": "vs",
+    "path": "./themes/clay-paper.json"
+   },
+   {
+    "id": "Electric Eel Paper",
+    "label": "Electric Eel Paper",
+    "uiTheme": "vs",
+    "path": "./themes/electric-eel-paper.json"
+   },
+   {
+    "id": "Plum Jam Paper",
+    "label": "Plum Jam Paper",
+    "uiTheme": "vs",
+    "path": "./themes/plum-jam-paper.json"
+   },
+   {
+    "id": "Meadow Paper",
+    "label": "Meadow Paper",
+    "uiTheme": "vs",
+    "path": "./themes/meadow-paper.json"
+   },
+   {
+    "id": "Ink Well Paper",
+    "label": "Ink Well Paper",
+    "uiTheme": "vs",
+    "path": "./themes/ink-well-paper.json"
+   },
+   {
+    "id": "Sunday Morning Paper",
+    "label": "Sunday Morning Paper",
+    "uiTheme": "vs",
+    "path": "./themes/sunday-morning-paper.json"
+   },
+   {
+    "id": "Radio Tower Paper",
+    "label": "Radio Tower Paper",
+    "uiTheme": "vs",
+    "path": "./themes/radio-tower-paper.json"
+   },
+   {
+    "id": "Glacier Paper",
+    "label": "Glacier Paper",
+    "uiTheme": "vs",
+    "path": "./themes/glacier-paper.json"
+   },
+   {
+    "id": "Marigold Paper",
+    "label": "Marigold Paper",
+    "uiTheme": "vs",
+    "path": "./themes/marigold-paper.json"
+   },
+   {
+    "id": "Subtropic Paper",
+    "label": "Subtropic Paper",
+    "uiTheme": "vs",
+    "path": "./themes/subtropic-paper.json"
+   },
+   {
+    "id": "Chalkboard Paper",
+    "label": "Chalkboard Paper",
+    "uiTheme": "vs",
+    "path": "./themes/chalkboard-paper.json"
+   },
+   {
+    "id": "Overnight Train Paper",
+    "label": "Overnight Train Paper",
+    "uiTheme": "vs",
+    "path": "./themes/overnight-train-paper.json"
+   },
+   {
+    "id": "Tidepool Noon",
+    "label": "Tidepool Noon",
+    "uiTheme": "vs",
+    "path": "./themes/tidepool-noon.json"
+   },
+   {
+    "id": "Night Market Noon",
+    "label": "Night Market Noon",
+    "uiTheme": "vs",
+    "path": "./themes/night-market-noon.json"
+   },
+   {
+    "id": "Fig Tree Noon",
+    "label": "Fig Tree Noon",
+    "uiTheme": "vs",
+    "path": "./themes/fig-tree-noon.json"
+   },
+   {
+    "id": "Lighthouse Noon",
+    "label": "Lighthouse Noon",
+    "uiTheme": "vs",
+    "path": "./themes/lighthouse-noon.json"
+   },
+   {
+    "id": "Copper Mine Noon",
+    "label": "Copper Mine Noon",
+    "uiTheme": "vs",
+    "path": "./themes/copper-mine-noon.json"
+   },
+   {
+    "id": "Moss Garden Noon",
+    "label": "Moss Garden Noon",
+    "uiTheme": "vs",
+    "path": "./themes/moss-garden-noon.json"
+   },
+   {
+    "id": "Paper Lantern Noon",
+    "label": "Paper Lantern Noon",
+    "uiTheme": "vs",
+    "path": "./themes/paper-lantern-noon.json"
+   },
+   {
+    "id": "Winter Bus Noon",
+    "label": "Winter Bus Noon",
+    "uiTheme": "vs",
+    "path": "./themes/winter-bus-noon.json"
+   },
+   {
+    "id": "Sour Cherry Noon",
+    "label": "Sour Cherry Noon",
+    "uiTheme": "vs",
+    "path": "./themes/sour-cherry-noon.json"
+   },
+   {
+    "id": "Old Cinema Noon",
+    "label": "Old Cinema Noon",
+    "uiTheme": "vs",
+    "path": "./themes/old-cinema-noon.json"
+   },
+   {
+    "id": "Coral Reef Noon",
+    "label": "Coral Reef Noon",
+    "uiTheme": "vs",
+    "path": "./themes/coral-reef-noon.json"
+   },
+   {
+    "id": "Lavender Farm Noon",
+    "label": "Lavender Farm Noon",
+    "uiTheme": "vs",
+    "path": "./themes/lavender-farm-noon.json"
+   },
+   {
+    "id": "Swimming Pool Noon",
+    "label": "Swimming Pool Noon",
+    "uiTheme": "vs",
+    "path": "./themes/swimming-pool-noon.json"
+   },
+   {
+    "id": "Rust Belt Noon",
+    "label": "Rust Belt Noon",
+    "uiTheme": "vs",
+    "path": "./themes/rust-belt-noon.json"
+   },
+   {
+    "id": "Greenhouse Noon",
+    "label": "Greenhouse Noon",
+    "uiTheme": "vs",
+    "path": "./themes/greenhouse-noon.json"
+   },
+   {
+    "id": "Neon Alley Noon",
+    "label": "Neon Alley Noon",
+    "uiTheme": "vs",
+    "path": "./themes/neon-alley-noon.json"
+   },
+   {
+    "id": "Tangerine Noon",
+    "label": "Tangerine Noon",
+    "uiTheme": "vs",
+    "path": "./themes/tangerine-noon.json"
+   },
+   {
+    "id": "Polar Station Noon",
+    "label": "Polar Station Noon",
+    "uiTheme": "vs",
+    "path": "./themes/polar-station-noon.json"
+   },
+   {
+    "id": "Vinyl Room Noon",
+    "label": "Vinyl Room Noon",
+    "uiTheme": "vs",
+    "path": "./themes/vinyl-room-noon.json"
+   },
+   {
+    "id": "Blueprint Noon",
+    "label": "Blueprint Noon",
+    "uiTheme": "vs",
+    "path": "./themes/blueprint-noon.json"
+   },
+   {
+    "id": "Tea House Noon",
+    "label": "Tea House Noon",
+    "uiTheme": "vs",
+    "path": "./themes/tea-house-noon.json"
+   },
+   {
+    "id": "Midnight Tram Noon",
+    "label": "Midnight Tram Noon",
+    "uiTheme": "vs",
+    "path": "./themes/midnight-tram-noon.json"
+   },
+   {
+    "id": "Watermelon Noon",
+    "label": "Watermelon Noon",
+    "uiTheme": "vs",
+    "path": "./themes/watermelon-noon.json"
+   },
+   {
+    "id": "Dust Storm Noon",
+    "label": "Dust Storm Noon",
+    "uiTheme": "vs",
+    "path": "./themes/dust-storm-noon.json"
+   },
+   {
+    "id": "Orchid Noon",
+    "label": "Orchid Noon",
+    "uiTheme": "vs",
+    "path": "./themes/orchid-noon.json"
+   },
+   {
+    "id": "Harbour Noon",
+    "label": "Harbour Noon",
+    "uiTheme": "vs",
+    "path": "./themes/harbour-noon.json"
+   },
+   {
+    "id": "Pinball Noon",
+    "label": "Pinball Noon",
+    "uiTheme": "vs",
+    "path": "./themes/pinball-noon.json"
+   },
+   {
+    "id": "Olive Grove Noon",
+    "label": "Olive Grove Noon",
+    "uiTheme": "vs",
+    "path": "./themes/olive-grove-noon.json"
+   },
+   {
+    "id": "Aurora Noon",
+    "label": "Aurora Noon",
+    "uiTheme": "vs",
+    "path": "./themes/aurora-noon.json"
+   },
+   {
+    "id": "Brick Lane Noon",
+    "label": "Brick Lane Noon",
+    "uiTheme": "vs",
+    "path": "./themes/brick-lane-noon.json"
+   },
+   {
+    "id": "Raincoat Noon",
+    "label": "Raincoat Noon",
+    "uiTheme": "vs",
+    "path": "./themes/raincoat-noon.json"
+   },
+   {
+    "id": "Deep Lake Noon",
+    "label": "Deep Lake Noon",
+    "uiTheme": "vs",
+    "path": "./themes/deep-lake-noon.json"
+   },
+   {
+    "id": "Bubblegum Noon",
+    "label": "Bubblegum Noon",
+    "uiTheme": "vs",
+    "path": "./themes/bubblegum-noon.json"
+   },
+   {
+    "id": "Campfire Noon",
+    "label": "Campfire Noon",
+    "uiTheme": "vs",
+    "path": "./themes/campfire-noon.json"
+   },
+   {
+    "id": "Silver Birch Noon",
+    "label": "Silver Birch Noon",
+    "uiTheme": "vs",
+    "path": "./themes/silver-birch-noon.json"
+   },
+   {
+    "id": "Jazz Club Noon",
+    "label": "Jazz Club Noon",
+    "uiTheme": "vs",
+    "path": "./themes/jazz-club-noon.json"
+   },
+   {
+    "id": "Kiwi Noon",
+    "label": "Kiwi Noon",
+    "uiTheme": "vs",
+    "path": "./themes/kiwi-noon.json"
+   },
+   {
+    "id": "Sailor Noon",
+    "label": "Sailor Noon",
+    "uiTheme": "vs",
+    "path": "./themes/sailor-noon.json"
+   },
+   {
+    "id": "Hot Springs Noon",
+    "label": "Hot Springs Noon",
+    "uiTheme": "vs",
+    "path": "./themes/hot-springs-noon.json"
+   },
+   {
+    "id": "Quiet Library Noon",
+    "label": "Quiet Library Noon",
+    "uiTheme": "vs",
+    "path": "./themes/quiet-library-noon.json"
+   },
+   {
+    "id": "Arcade Noon",
+    "label": "Arcade Noon",
+    "uiTheme": "vs",
+    "path": "./themes/arcade-noon.json"
+   },
+   {
+    "id": "Peach Fuzz Noon",
+    "label": "Peach Fuzz Noon",
+    "uiTheme": "vs",
+    "path": "./themes/peach-fuzz-noon.json"
+   },
+   {
+    "id": "Storm Glass Noon",
+    "label": "Storm Glass Noon",
+    "uiTheme": "vs",
+    "path": "./themes/storm-glass-noon.json"
+   },
+   {
+    "id": "Cactus Noon",
+    "label": "Cactus Noon",
+    "uiTheme": "vs",
+    "path": "./themes/cactus-noon.json"
+   },
+   {
+    "id": "Velvet Noon",
+    "label": "Velvet Noon",
+    "uiTheme": "vs",
+    "path": "./themes/velvet-noon.json"
+   },
+   {
+    "id": "Snow Fox Noon",
+    "label": "Snow Fox Noon",
+    "uiTheme": "vs",
+    "path": "./themes/snow-fox-noon.json"
+   },
+   {
+    "id": "Honeycomb Noon",
+    "label": "Honeycomb Noon",
+    "uiTheme": "vs",
+    "path": "./themes/honeycomb-noon.json"
+   },
+   {
+    "id": "Metro Noon",
+    "label": "Metro Noon",
+    "uiTheme": "vs",
+    "path": "./themes/metro-noon.json"
+   },
+   {
+    "id": "Rose Quartz Noon",
+    "label": "Rose Quartz Noon",
+    "uiTheme": "vs",
+    "path": "./themes/rose-quartz-noon.json"
+   },
+   {
+    "id": "Submarine Noon",
+    "label": "Submarine Noon",
+    "uiTheme": "vs",
+    "path": "./themes/submarine-noon.json"
+   },
+   {
+    "id": "Papaya Noon",
+    "label": "Papaya Noon",
+    "uiTheme": "vs",
+    "path": "./themes/papaya-noon.json"
+   },
+   {
+    "id": "Observatory Noon",
+    "label": "Observatory Noon",
+    "uiTheme": "vs",
+    "path": "./themes/observatory-noon.json"
+   },
+   {
+    "id": "Clay Noon",
+    "label": "Clay Noon",
+    "uiTheme": "vs",
+    "path": "./themes/clay-noon.json"
+   },
+   {
+    "id": "Electric Eel Noon",
+    "label": "Electric Eel Noon",
+    "uiTheme": "vs",
+    "path": "./themes/electric-eel-noon.json"
+   },
+   {
+    "id": "Plum Jam Noon",
+    "label": "Plum Jam Noon",
+    "uiTheme": "vs",
+    "path": "./themes/plum-jam-noon.json"
+   },
+   {
+    "id": "Meadow Noon",
+    "label": "Meadow Noon",
+    "uiTheme": "vs",
+    "path": "./themes/meadow-noon.json"
+   },
+   {
+    "id": "Ink Well Noon",
+    "label": "Ink Well Noon",
+    "uiTheme": "vs",
+    "path": "./themes/ink-well-noon.json"
+   },
+   {
+    "id": "Sunday Morning Noon",
+    "label": "Sunday Morning Noon",
+    "uiTheme": "vs",
+    "path": "./themes/sunday-morning-noon.json"
+   },
+   {
+    "id": "Radio Tower Noon",
+    "label": "Radio Tower Noon",
+    "uiTheme": "vs",
+    "path": "./themes/radio-tower-noon.json"
+   },
+   {
+    "id": "Glacier Noon",
+    "label": "Glacier Noon",
+    "uiTheme": "vs",
+    "path": "./themes/glacier-noon.json"
+   },
+   {
+    "id": "Marigold Noon",
+    "label": "Marigold Noon",
+    "uiTheme": "vs",
+    "path": "./themes/marigold-noon.json"
+   },
+   {
+    "id": "Subtropic Noon",
+    "label": "Subtropic Noon",
+    "uiTheme": "vs",
+    "path": "./themes/subtropic-noon.json"
+   },
+   {
+    "id": "Chalkboard Noon",
+    "label": "Chalkboard Noon",
+    "uiTheme": "vs",
+    "path": "./themes/chalkboard-noon.json"
+   },
+   {
+    "id": "Overnight Train Noon",
+    "label": "Overnight Train Noon",
+    "uiTheme": "vs",
+    "path": "./themes/overnight-train-noon.json"
+   }
+  ]
+ }
+}

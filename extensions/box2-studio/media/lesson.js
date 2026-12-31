@@ -1,0 +1,28 @@
+const app = document.querySelector('#app'), send = m => vs.postMessage(m); let L, hint = false;
+const esc = s => String(s).replace(/[&<>]/g, c => `&#${c.charCodeAt(0)};`);
+const inline = s => esc(s).replace(/`` ?(.+?) ?``|`([^`]+)`/g, (_, a, b) => `<code>${a ?? b}</code>`).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+const md = s => s.split(/```\n?/).map((p, i) => i % 2 ? `<pre><code>${esc(p.replace(/\n$/, ''))}</code></pre>` : p.trim().split(/\n\n/).filter(Boolean).map(b => { const l = b.split('\n'), k = l.findIndex(x => x.startsWith('- ')); if (k < 0) return `<p>${inline(b).replace(/\n/g, '<br>')}</p>`; return (k ? `<p>${inline(l.slice(0, k).join(' '))}</p>` : '') + `<ul>${l.slice(k).map(x => `<li>${inline(x.slice(2))}</li>`).join('')}</ul>`; }).join('')).join('');
+const dots = d => d.map((x, i) => `<button class="${x ? 'ok' : ''}${i === L.i ? ' now' : ''}" data-i="${i}" aria-label="${T('Lesson', 'Leçon')} ${i + 1}"></button>`).join('');
+let soon; const live = c => { const f = document.querySelector('.live'); if (!f) return; clearTimeout(soon); if (!L.js) return void (f.srcdoc = c); soon = setTimeout(() => { f.srcdoc = c; }, f.srcdoc ? 500 : 0); }; // a game restarts when you pause, not at each letter
+function draw() {
+	hint = false;
+	app.innerHTML = `<div class="bar"><button id="home">DevDumies</button><span>${esc(L.track)}, ${L.i + 1} / ${L.n}</span><div class="dots">${dots(L.done)}</div></div><h1 class="in">${esc(L.title)}</h1><div class="txt in" style="--i:2">${md(L.text)}</div>${L.live ? `<iframe class="live${L.js ? ' tall' : ''}" sandbox="${L.js ? 'allow-scripts' : ''}" title="${T('Preview', 'Aperçu')}"></iframe>` : ''}<div class="acts"><button class="btn" id="check">${T('Check my answer', 'Vérifier ma réponse')}</button><kbd>Ctrl+F9</kbd></div><p class="quiet"><button id="hint">${T('Give me a hint', 'Donne-moi un indice')}</button>, <button id="reset">${T('start this one over', 'recommencer celle-ci')}</button></p><div class="res" hidden></div>`;
+	document.querySelector('#home').onclick = () => send({ type: 'home' }); document.querySelector('#check').onclick = () => send({ type: 'check' }); document.querySelector('#reset').onclick = () => send({ type: 'reset' });
+	document.querySelector('#hint').onclick = e => { const p = e.target.closest('p'); p.innerHTML = inline(L.hint) + `<br><button id="sol">${T('Still stuck? Show one solution', 'Toujours bloqué ? Montre une solution')}</button>`; p.querySelector('#sol').onclick = () => send({ type: 'solution' }); };
+	document.querySelector('.dots').onclick = e => { const b = e.target.closest('[data-i]'); if (b) send({ type: 'go', i: +b.dataset.i }); };
+	live(L.code); scrollTo(0, 0);
+}
+const words = { python: { null: 'None', true: 'True', false: 'False' }, lua: { null: 'nil' } };
+const val = v => typeof v === 'string' ? `"${v}"` : JSON.stringify(v).replace(/\b(null|true|false)\b/g, w => words[L.code_]?.[w] ?? w);
+function result(r) {
+	const box = document.querySelector('.res'); box.hidden = false; const last = L.i + 1 === L.n; let s = '';
+	if (r.error) s = `<h3 class="bad">${r.error.slow ? T('It never stops', 'Ça ne s\'arrête jamais') : T('The program stopped on an error', 'Le programme s\'est arrêté sur une erreur')}</h3><p>${r.error.slow ? T('A loop probably runs forever. Look at what makes it end.', 'Une boucle tourne sans doute à l\'infini. Regarde ce qui doit l\'arrêter.') : (r.error.line ? `${T('Line', 'Ligne')} ${r.error.line}: ` : '') + `<code>${esc(r.error.message)}</code>`}</p>`;
+	else {
+		s = r.ok ? `<h3 class="good">${T('That is it.', 'C\'est ça.')}</h3>` : `<h3>${T('Almost. Here is what happened:', 'Presque. Voilà ce qui s\'est passé :')}</h3>`;
+		s += `<ul>${r.checks.map(c => `<li><span class="${c.ok ? 'good' : 'bad'}">${c.ok ? '✓' : '✗'}</span><div>${c.kind === 'code' ? inline(c.hint ?? '') : c.kind === 'call' ? `<code>${esc(c.expr)}</code> ${c.ok ? T('gives', 'donne') + ` <code>${esc(val(c.got))}</code>` : `<pre>${T('expected', 'attendu')}  ${esc(val(c.want))}\n${T('got', 'obtenu')}   ${esc(c.error ?? val(c.got))}</pre>`}` : c.kind === 'rows' ? (c.ok ? T('The result is right', 'Le résultat est le bon') : `<pre>${T('expected', 'attendu')}  ${esc(c.want)}\n${T('got', 'obtenu')}   ${esc(c.got)}</pre>`) : (c.ok ? T('The result is right', 'Le résultat est le bon') : `<pre>${T('expected', 'attendu')}\n${esc(c.want)}\n${T('got', 'obtenu')}\n${esc(c.got || T('(nothing)', '(rien)'))}</pre>`)}</div></li>`).join('')}</ul>`;
+	}
+	if (r.output) s += `<pre class="con">${esc(r.output)}</pre>`;
+	if (r.ok) s += `<div class="acts"><button class="btn" id="next">${last ? T('Back home', 'Retour à l\'accueil') : L.project ? T('Next step', 'Étape suivante') : T('Next lesson', 'Leçon suivante')}</button>${L.project && last ? `<button class="btn flat" id="keep">${T('Keep it in a folder', 'Le garder dans un dossier')}</button>` : ''}</div>`;
+	box.innerHTML = s; const kp = box.querySelector('#keep'); if (kp) kp.onclick = () => send({ type: 'keep' }); const n = box.querySelector('#next'); if (n) { n.onclick = () => send(last ? { type: 'home' } : { type: 'go', i: L.i + 1 }); } box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+addEventListener('message', e => { const m = e.data; if (m.type === 'lesson') { L = m; draw(); } if (m.type === 'live') live(m.code); if (m.type === 'busy') { const b = document.querySelector('#check'); b.textContent = T('Checking…', 'Vérification…'); } if (m.type === 'result') { document.querySelector('#check').textContent = T('Check my answer', 'Vérifier ma réponse'); L.done = m.done; document.querySelector('.dots').innerHTML = dots(m.done); result(m.r); } }); send({ type: 'ready' });

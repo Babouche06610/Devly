@@ -1,0 +1,106 @@
+Start
+Welkom
+Tutorial
+Laat zien
+Welkom bij Devly.
+Drie vragen, dan leid ik je rond.
+Jouw taal
+nog {0}
+Jij en code
+Ik heb nog nooit geprogrammeerd
+Ik kan een beetje
+Ik programmeer al
+Jouw stijl
+Tutorial starten
+Laat zien wat er anders is
+Ik kijk zelf wel rond
+Wat maken we vandaag?
+Map openen
+Project beginnen
+{0} startprojecten
+Verder leren
+Leren programmeren
+vanaf nul
+Nieuw bestand schrijven
+Verder met de tutorial
+Tutorial volgen
+alles uitgelegd
+Ga verder waar je was
+Volle maan. Je hebt alle lessen af.
+{0} van {1} lessen. De maan licht op terwijl je leert.
+De tutorial
+Hij blijft rechts terwijl je de echte Devly gebruikt, wijst dingen aan en ziet wanneer je ze hebt gedaan. Begin waar je wilt.
+Korte lessen met echte code. Jij schrijft, Devly controleert en zegt wat er mis is. Alles werkt offline.
+Doorgaan
+Beginnen
+Begeleide projecten
+Iets echts, stap voor stap gebouwd. Je code gaat van stap naar stap mee en aan het eind mag je hem houden.
+{0} stappen
+Begin met iets dat werkt
+Elk startproject werkt meteen, met een lijst dingen om daarna te proberen.
+{0} thema's
+Tien ervan, elke dag andere. Eén klik en het staat aan.
+Bekijk ze allemaal
+Verras me
+Gebouwd op Code - OSS
+Zoek een bestand of opdracht
+Bestand openen
+Repository klonen
+{0} lessen
+Nog niets. Je mappen wachten hier straks op je.
+Oefening van de dag
+Thema van de dag
+Handige toetsen
+Naar een bestand gaan
+Elke opdracht uitvoeren
+Dit bestand uitvoeren
+Regel als commentaar zetten
+Volgende overeenkomst selecteren
+Regel verplaatsen
+Naar de definitie gaan
+Overal hernoemen
+In alle bestanden zoeken
+Terminal openen
+Editor splitsen
+Alle sneltoetsen
+Deze pagina tonen als Devly start
+Klaar!
+Jouw beurt
+Afronden
+Overslaan
+Volgende
+Terug
+Tutorial verlaten
+Controleer mijn antwoord
+Controleren…
+Geef me een hint
+deze opnieuw beginnen
+Nog steeds vast? Toon een oplossing
+Dat is het.
+Bijna. Dit gebeurde er:
+Het stopt nooit
+Het programma stopte door een fout
+Waarschijnlijk loopt een lus eindeloos door. Kijk wat hem moet stoppen.
+verwacht
+gekregen
+Volgende stap
+Volgende les
+Terug naar start
+Bewaren in een map
+Open een programma en test het hier met een invoer en het antwoord dat je verwacht.
+Bezig…
+Tests uitvoeren
+Test toevoegen
+Wat het programma krijgt
+Wat het moet tonen
+Wat het heeft getoond
+Thema's
+Zoek een thema
+Alle
+Favorieten
+Regel
+geeft
+Het resultaat klopt
+(niets)
+Nog geen test. Een test is een invoer en het antwoord dat je verwacht.
+Niets hier. Probeer een andere kleur.

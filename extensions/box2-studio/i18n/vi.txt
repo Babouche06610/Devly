@@ -1,0 +1,106 @@
+Trang chủ
+Chào mừng
+Hướng dẫn
+Chỉ cho tôi
+Chào mừng bạn đến với Devly.
+Ba câu hỏi, rồi tôi dẫn bạn đi xem.
+Ngôn ngữ của bạn
+thêm {0}
+Bạn và mã
+Tôi chưa từng lập trình
+Tôi biết một chút
+Tôi đã biết lập trình
+Giao diện của bạn
+Bắt đầu hướng dẫn
+Cho tôi xem có gì khác
+Tôi tự khám phá
+Hôm nay làm gì nào?
+Mở thư mục
+Bắt đầu dự án
+{0} mẫu
+Học tiếp
+Học lập trình
+từ con số không
+Viết tệp mới
+Tiếp tục hướng dẫn
+Theo hướng dẫn
+giải thích tất cả
+Tiếp tục từ chỗ đã dừng
+Trăng tròn. Bạn đã xong mọi bài học.
+{0} trên {1} bài học. Trăng sáng dần khi bạn học.
+Hướng dẫn
+Nó ở bên phải khi bạn dùng Devly thật, chỉ vào từng phần và biết khi nào bạn làm xong. Bắt đầu ở đâu cũng được.
+Bài học ngắn với mã thật. Bạn viết, Devly kiểm tra và cho biết chỗ sai. Tất cả chạy không cần mạng.
+Tiếp tục
+Bắt đầu
+Dự án có hướng dẫn
+Một thứ thật, làm từng bước. Mã của bạn nối tiếp từ bước này sang bước khác và cuối cùng là của bạn.
+{0} bước
+Bắt đầu từ thứ đã chạy được
+Mẫu nào cũng chạy được ngay, kèm danh sách những thứ nên thử tiếp.
+{0} chủ đề
+Mười trong số đó, mỗi ngày một khác. Một cú nhấp là xong.
+Xem tất cả
+Làm tôi bất ngờ
+Xây dựng trên Code - OSS
+Tìm tệp hoặc lệnh
+Mở tệp
+Sao chép kho mã
+{0} bài học
+Chưa có gì. Các thư mục của bạn sẽ đợi ở đây.
+Bài tập hôm nay
+Chủ đề hôm nay
+Phím nên biết
+Đến một tệp
+Chạy lệnh bất kỳ
+Chạy tệp này
+Chuyển dòng thành chú thích
+Chọn chỗ khớp tiếp theo
+Di chuyển dòng
+Đến định nghĩa
+Đổi tên ở mọi nơi
+Tìm trong mọi tệp
+Mở terminal
+Chia đôi trình soạn thảo
+Tất cả phím tắt
+Hiện trang này khi Devly khởi động
+Xong!
+Đến lượt bạn
+Kết thúc
+Bỏ qua
+Tiếp
+Quay lại
+Thoát hướng dẫn
+Kiểm tra câu trả lời
+Đang kiểm tra…
+Gợi ý cho tôi
+làm lại bài này
+Vẫn bí? Xem một lời giải
+Đúng rồi.
+Gần đúng. Đây là điều đã xảy ra:
+Nó không bao giờ dừng
+Chương trình dừng vì lỗi
+Có lẽ một vòng lặp chạy mãi. Hãy xem điều gì phải kết thúc nó.
+mong đợi
+nhận được
+Bước tiếp theo
+Bài tiếp theo
+Về trang chủ
+Giữ trong một thư mục
+Mở một chương trình và kiểm thử tại đây với đầu vào và câu trả lời bạn mong đợi.
+Đang chạy…
+Chạy kiểm thử
+Thêm kiểm thử
+Chương trình nhận gì
+Phải in ra gì
+Đã in ra gì
+Chủ đề
+Tìm chủ đề
+Tất cả
+Yêu thích
+Dòng
+cho ra
+Kết quả đúng
+(không có gì)
+Chưa có kiểm thử. Kiểm thử là một đầu vào và câu trả lời bạn mong đợi.
+Không có gì ở đây. Thử màu khác.

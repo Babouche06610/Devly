@@ -1,0 +1,106 @@
+Inicio
+Bienvenida
+Tutorial
+Enséñamelo
+Te damos la bienvenida a Devly.
+Tres preguntas y te lo enseño todo.
+Tu idioma
+{0} más
+Tú y el código
+Nunca he programado
+Sé un poco
+Ya programo
+Tu estilo
+Empezar el tutorial
+Enséñame qué cambia
+Lo exploro por mi cuenta
+¿Qué hacemos hoy?
+Abrir una carpeta
+Empezar un proyecto
+{0} plantillas
+Seguir aprendiendo
+Aprender a programar
+desde cero
+Escribir un archivo nuevo
+Seguir con el tutorial
+Hacer el tutorial
+todo, explicado
+Sigue donde lo dejaste
+Luna llena. Has terminado todas las lecciones.
+{0} de {1} lecciones. La luna se ilumina a medida que aprendes.
+El tutorial
+Se queda a la derecha mientras usas el Devly de verdad, señala las cosas y ve cuándo las has hecho. Empieza donde quieras.
+Lecciones cortas con código de verdad. Tú escribes, Devly comprueba y te dice qué falla. Todo funciona sin conexión.
+Continuar
+Empezar
+Proyectos guiados
+Algo real, construido paso a paso. Tu código sigue de un paso al siguiente y al final te lo quedas.
+{0} pasos
+Partir de algo que funciona
+Cada plantilla funciona tal cual, con una lista de cosas para probar después.
+{0} temas
+Diez de ellos, distintos cada día. Un clic y listo.
+Verlos todos
+Sorpréndeme
+Hecho sobre Code - OSS
+Buscar un archivo o un comando
+Abrir un archivo
+Clonar un repositorio
+{0} lecciones
+Nada todavía. Tus carpetas te esperarán aquí.
+Ejercicio del día
+Tema del día
+Teclas que conviene conocer
+Ir a un archivo
+Ejecutar cualquier comando
+Ejecutar este archivo
+Comentar una línea
+Seleccionar la siguiente coincidencia
+Mover una línea
+Ir a la definición
+Renombrar en todas partes
+Buscar en todos los archivos
+Abrir la terminal
+Dividir el editor
+Todos los atajos
+Mostrar esta página al abrir Devly
+¡Hecho!
+Te toca
+Terminar
+Saltar
+Siguiente
+Atrás
+Salir del tutorial
+Comprobar mi respuesta
+Comprobando…
+Dame una pista
+empezar esta de nuevo
+¿Sigues sin verlo? Muestra una solución
+Eso es.
+Casi. Esto es lo que ha pasado:
+No termina nunca
+El programa se detuvo por un error
+Seguramente un bucle no acaba nunca. Mira qué debería pararlo.
+esperado
+obtenido
+Paso siguiente
+Lección siguiente
+Volver al inicio
+Guardarlo en una carpeta
+Abre un programa y pruébalo aquí con una entrada y la respuesta que esperas.
+En marcha…
+Ejecutar las pruebas
+Añadir una prueba
+Lo que recibe el programa
+Lo que debe mostrar
+Lo que ha mostrado
+Temas
+Buscar un tema
+Todos
+Favoritos
+Línea
+da
+El resultado es correcto
+(nada)
+Aún no hay pruebas. Una prueba es una entrada y la respuesta que esperas.
+Aquí no hay nada. Prueba otro color.

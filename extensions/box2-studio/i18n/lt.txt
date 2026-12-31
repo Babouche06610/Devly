@@ -1,0 +1,106 @@
+Pradžia
+Sveiki
+Pamoka
+Parodyk
+Sveiki atvykę į Devly.
+Trys klausimai, tada viską parodysiu.
+Tavo kalba
+dar {0}
+Tu ir kodas
+Niekada neprogramavau
+Šiek tiek moku
+Jau programuoju
+Tavo išvaizda
+Pradėti pamoką
+Parodyk, kas kitaip
+Apsidairysiu pats
+Ką šiandien kursime?
+Atverti aplanką
+Pradėti projektą
+Šablonai: {0}
+Tęsti mokymąsi
+Išmokti programuoti
+nuo nulio
+Rašyti naują failą
+Tęsti pamoką
+Pereiti pamoką
+viskas paaiškinta
+Tęsk ten, kur baigei
+Pilnatis. Baigei visus pratimus.
+Pratimai: {0} iš {1}. Mėnulis nušvinta tau besimokant.
+Pamoka
+Ji lieka dešinėje, kol naudoji tikrą Devly, rodo dalykus ir mato, kada juos atlikai. Pradėk, kur nori.
+Trumpi pratimai su tikru kodu. Tu rašai, Devly tikrina ir pasako, kas negerai. Viskas veikia be interneto.
+Tęsti
+Pradėti
+Projektai žingsnis po žingsnio
+Vienas tikras dalykas, kuriamas žingsnis po žingsnio. Tavo kodas keliauja iš žingsnio į žingsnį, o pabaigoje lieka tau.
+Žingsniai: {0}
+Pradėk nuo to, kas veikia
+Kiekvienas šablonas veikia iš karto ir turi sąrašą, ką išbandyti toliau.
+Temos: {0}
+Dešimt jų, kasdien kitokios. Vienas spustelėjimas, ir viskas.
+Rodyti visas
+Nustebink mane
+Sukurta Code - OSS pagrindu
+Rasti failą ar komandą
+Atverti failą
+Klonuoti saugyklą
+Pratimai: {0}
+Kol kas nieko. Tavo aplankai lauks tavęs čia.
+Dienos pratimas
+Dienos tema
+Klavišai, kuriuos verta žinoti
+Eiti į failą
+Vykdyti bet kurią komandą
+Paleisti šį failą
+Užkomentuoti eilutę
+Pažymėti kitą atitikmenį
+Perkelti eilutę
+Eiti į apibrėžimą
+Pervadinti visur
+Ieškoti visuose failuose
+Atverti terminalą
+Padalyti redaktorių
+Visi spartieji klavišai
+Rodyti šį puslapį paleidus Devly
+Atlikta!
+Tavo eilė
+Baigti
+Praleisti
+Toliau
+Atgal
+Išeiti iš pamokos
+Tikrinti mano atsakymą
+Tikrinama…
+Duok užuominą
+pradėti šį iš naujo
+Vis dar nepavyksta? Parodyk sprendimą
+Būtent taip.
+Beveik. Štai kas įvyko:
+Tai niekada nesibaigia
+Programa sustojo dėl klaidos
+Ciklas tikriausiai sukasi be galo. Pažiūrėk, kas turėtų jį sustabdyti.
+laukta
+gauta
+Kitas žingsnis
+Kitas pratimas
+Grįžti į pradžią
+Pasilikti aplanke
+Atverk programą ir išbandyk ją čia su įvestimi ir laukiamu atsakymu.
+Vykdoma…
+Paleisti testus
+Pridėti testą
+Ką programa gauna
+Ką ji turi išvesti
+Ką ji išvedė
+Temos
+Rasti temą
+Visos
+Mėgstamos
+Eilutė
+duoda
+Rezultatas teisingas
+(nieko)
+Testų dar nėra. Testas yra įvestis ir laukiamas atsakymas.
+Čia nieko nėra. Išbandyk kitą spalvą.

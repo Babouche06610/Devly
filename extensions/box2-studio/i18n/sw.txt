@@ -1,0 +1,106 @@
+Mwanzo
+Karibu
+Mafunzo
+Nionyeshe
+Karibu Devly.
+Maswali matatu, kisha nikuonyeshe kila kitu.
+Lugha yako
+{0} zaidi
+Wewe na msimbo
+Sijawahi kuandika msimbo
+Ninajua kidogo
+Tayari ninaandika msimbo
+Mwonekano wako
+Anza mafunzo
+Nionyeshe kilicho tofauti
+Nitaangalia mwenyewe
+Leo tunatengeneza nini?
+Fungua folda
+Anza mradi
+Violezo {0}
+Endelea kujifunza
+Jifunze kuandika msimbo
+kuanzia mwanzo
+Andika faili jipya
+Endelea na mafunzo
+Fuata mafunzo
+kila kitu kimeelezwa
+Endelea ulipoachia
+Mwezi mpevu. Umemaliza masomo yote.
+Masomo {0} kati ya {1}. Mwezi unang'aa unapojifunza.
+Mafunzo
+Hubaki upande wa kulia unapotumia Devly halisi, huonyesha vitu na huona unapovifanya. Anza popote.
+Masomo mafupi yenye msimbo halisi. Unaandika, Devly inakagua na kukuambia kosa. Yote hufanya kazi bila intaneti.
+Endelea
+Anza
+Miradi yenye mwongozo
+Kitu kimoja halisi, kinajengwa hatua kwa hatua. Msimbo wako unaendelea hatua hadi hatua, na mwishoni unabaki wako.
+Hatua {0}
+Anza na kitu kinachofanya kazi
+Kila kiolezo hufanya kazi kilivyo, kikiwa na orodha ya mambo ya kujaribu.
+Mandhari {0}
+Kumi kati yake, tofauti kila siku. Bofya mara moja tu.
+Ona zote
+Nishangaze
+Imejengwa juu ya Code - OSS
+Tafuta faili au amri
+Fungua faili
+Nakili hazina
+Masomo {0}
+Bado hakuna. Folda zako zitakusubiri hapa.
+Zoezi la leo
+Mandhari ya leo
+Vitufe vinavyofaa kujua
+Nenda kwenye faili
+Endesha amri yoyote
+Endesha faili hili
+Geuza mstari kuwa maoni
+Chagua kinachofuata kinacholingana
+Hamisha mstari
+Nenda kwenye ufafanuzi
+Badilisha jina kila mahali
+Tafuta kwenye faili zote
+Fungua terminali
+Gawanya kihariri
+Njia za mkato zote
+Onyesha ukurasa huu Devly inapoanza
+Imekamilika!
+Zamu yako
+Maliza
+Ruka
+Inayofuata
+Rudi
+Ondoka kwenye mafunzo
+Kagua jibu langu
+Inakagua…
+Nipe dokezo
+anza hili upya
+Bado umekwama? Onyesha suluhisho
+Ndivyo hivyo.
+Karibu. Hiki ndicho kilichotokea:
+Haisimami kamwe
+Programu ilisimama kwa hitilafu
+Huenda kitanzi kinaendelea milele. Angalia nini kinapaswa kukisimamisha.
+ilitarajiwa
+ilipatikana
+Hatua inayofuata
+Somo linalofuata
+Rudi mwanzo
+Hifadhi kwenye folda
+Fungua programu na uijaribu hapa kwa ingizo na jibu unalotarajia.
+Inaendesha…
+Endesha majaribio
+Ongeza jaribio
+Programu inachopokea
+Inachopaswa kuchapisha
+Ilichochapisha
+Mandhari
+Tafuta mandhari
+Zote
+Vipendwa
+Mstari
+inatoa
+Matokeo ni sahihi
+(hakuna)
+Bado hakuna jaribio. Jaribio ni ingizo na jibu unalotarajia.
+Hakuna kitu hapa. Jaribu rangi nyingine.

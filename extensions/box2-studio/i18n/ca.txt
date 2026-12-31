@@ -1,0 +1,106 @@
+Inici
+Benvinguda
+Tutorial
+Mostra-m'ho
+Et donem la benvinguda a Devly.
+Tres preguntes i t'ho ensenyo tot.
+La teva llengua
+{0} més
+Tu i el codi
+No he programat mai
+En sé una mica
+Ja programo
+El teu estil
+Comença el tutorial
+Mostra'm què canvia
+Ja ho miro pel meu compte
+Què fem avui?
+Obre una carpeta
+Comença un projecte
+{0} plantilles
+Continua aprenent
+Aprèn a programar
+des de zero
+Escriu un fitxer nou
+Continua el tutorial
+Fes el tutorial
+tot, explicat
+Continua on ho vas deixar
+Lluna plena. Has acabat totes les lliçons.
+{0} de {1} lliçons. La lluna s'il·lumina a mesura que aprens.
+El tutorial
+Es queda a la dreta mentre fas servir el Devly de veritat, assenyala les coses i veu quan les has fetes. Comença on vulguis.
+Lliçons curtes amb codi de veritat. Tu escrius, Devly ho comprova i et diu què falla. Tot funciona sense connexió.
+Continua
+Comença
+Projectes guiats
+Una cosa real, construïda pas a pas. El teu codi segueix d'un pas al següent i al final te'l quedes.
+{0} passos
+Parteix d'alguna cosa que funciona
+Cada plantilla funciona tal com és, amb una llista de coses per provar després.
+{0} temes
+Deu, diferents cada dia. Un clic i ja està.
+Mostra'ls tots
+Sorprèn-me
+Fet sobre Code - OSS
+Cerca un fitxer o una ordre
+Obre un fitxer
+Clona un repositori
+{0} lliçons
+Encara res. Les teves carpetes t'esperaran aquí.
+Exercici del dia
+Tema del dia
+Tecles que val la pena conèixer
+Ves a un fitxer
+Executa qualsevol ordre
+Executa aquest fitxer
+Comenta una línia
+Selecciona la coincidència següent
+Mou una línia
+Ves a la definició
+Canvia el nom a tot arreu
+Cerca a tots els fitxers
+Obre el terminal
+Divideix l'editor
+Totes les dreceres
+Mostra aquesta pàgina en obrir Devly
+Fet!
+Et toca
+Acaba
+Omet
+Següent
+Enrere
+Surt del tutorial
+Comprova la meva resposta
+S'està comprovant…
+Dona'm una pista
+torna a començar aquesta
+Encara no surt? Mostra una solució
+Això mateix.
+Gairebé. Això és el que ha passat:
+No s'atura mai
+El programa s'ha aturat per un error
+Segurament un bucle no s'acaba mai. Mira què l'hauria d'aturar.
+esperat
+obtingut
+Pas següent
+Lliçó següent
+Torna a l'inici
+Desa'l en una carpeta
+Obre un programa i prova'l aquí amb una entrada i la resposta que esperes.
+En marxa…
+Executa les proves
+Afegeix una prova
+El que rep el programa
+El que ha de mostrar
+El que ha mostrat
+Temes
+Cerca un tema
+Tots
+Preferits
+Línia
+dona
+El resultat és correcte
+(res)
+Encara no hi ha proves. Una prova és una entrada i la resposta que esperes.
+No hi ha res. Prova un altre color.

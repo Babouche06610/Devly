@@ -1,0 +1,106 @@
+Beranda
+Selamat datang
+Tutorial
+Tunjukkan
+Selamat datang di Devly.
+Tiga pertanyaan, lalu aku tunjukkan semuanya.
+Bahasamu
+{0} lainnya
+Kamu dan kode
+Aku belum pernah ngoding
+Aku tahu sedikit
+Aku sudah bisa ngoding
+Tampilanmu
+Mulai tutorial
+Tunjukkan apa yang berbeda
+Aku lihat-lihat sendiri
+Hari ini kita buat apa?
+Buka folder
+Mulai proyek
+{0} templat
+Lanjut belajar
+Belajar ngoding
+dari nol
+Tulis file baru
+Lanjutkan tutorial
+Ikuti tutorial
+semuanya dijelaskan
+Lanjutkan dari yang terakhir
+Bulan purnama. Kamu sudah menyelesaikan semua pelajaran.
+{0} dari {1} pelajaran. Bulan makin terang saat kamu belajar.
+Tutorial
+Tetap di sebelah kanan saat kamu memakai Devly yang asli, menunjukkan bagian-bagiannya, dan tahu saat kamu sudah melakukannya. Mulai dari mana saja.
+Pelajaran singkat dengan kode asli. Kamu menulis, Devly memeriksa dan memberi tahu apa yang salah. Semuanya jalan tanpa internet.
+Lanjut
+Mulai
+Proyek terpandu
+Satu hal nyata, dibangun langkah demi langkah. Kodemu berlanjut dari satu langkah ke langkah berikutnya, dan akhirnya jadi milikmu.
+{0} langkah
+Mulai dari sesuatu yang sudah jalan
+Setiap templat langsung jalan, dengan daftar hal untuk dicoba berikutnya.
+{0} tema
+Sepuluh di antaranya, beda setiap hari. Sekali klik langsung terpasang.
+Lihat semua
+Kejutkan aku
+Dibuat di atas Code - OSS
+Cari file atau perintah
+Buka file
+Klon repositori
+{0} pelajaran
+Belum ada. Foldermu akan menunggu di sini.
+Latihan hari ini
+Tema hari ini
+Tombol yang perlu diketahui
+Buka file tertentu
+Jalankan perintah apa saja
+Jalankan file ini
+Jadikan baris komentar
+Pilih kecocokan berikutnya
+Pindahkan baris
+Buka definisi
+Ganti nama di semua tempat
+Cari di semua file
+Buka terminal
+Bagi editor
+Semua pintasan
+Tampilkan halaman ini saat Devly dibuka
+Selesai!
+Giliranmu
+Selesai
+Lewati
+Berikutnya
+Kembali
+Keluar dari tutorial
+Periksa jawabanku
+Memeriksa…
+Beri aku petunjuk
+ulangi yang ini
+Masih buntu? Tampilkan satu solusi
+Itu dia.
+Hampir. Ini yang terjadi:
+Tidak pernah berhenti
+Program berhenti karena galat
+Mungkin ada perulangan tanpa akhir. Lihat apa yang seharusnya menghentikannya.
+diharapkan
+didapat
+Langkah berikutnya
+Pelajaran berikutnya
+Kembali ke beranda
+Simpan di folder
+Buka program, lalu uji di sini dengan masukan dan jawaban yang kamu harapkan.
+Berjalan…
+Jalankan tes
+Tambah tes
+Yang diterima program
+Yang harus dicetak
+Yang dicetak
+Tema
+Cari tema
+Semua
+Favorit
+Baris
+menghasilkan
+Hasilnya benar
+(tidak ada)
+Belum ada tes. Tes adalah masukan dan jawaban yang kamu harapkan.
+Tidak ada apa-apa. Coba warna lain.

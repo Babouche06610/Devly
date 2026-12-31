@@ -1,0 +1,3 @@
+Pyodide is distributed under the Mozilla Public License 2.0.
+Licence text: https://www.mozilla.org/MPL/2.0/   Source code: https://github.com/pyodide/pyodide
+It contains CPython, distributed under the PSF licence: https://docs.python.org/3/license.html
